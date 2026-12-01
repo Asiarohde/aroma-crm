@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-11-30T16:36:56.079Z",
+ "updatedAt": "2026-12-01T23:29:12.244Z",
  "items": [
+  {
+   "id": "pm:43112046",
+   "source": "pubmed",
+   "title": "Diagnosing Posttraumatic Stress Disorder and Integrating Distress Tolerance, Exercise, Aromatherapy, and Pharmacological Management into Integrative Psychiatric Nursing Care: An Integrative Review",
+   "journal": "J Psychosoc Nurs Ment Health Serv",
+   "date": "2026-11-30",
+   "authors": "Weber-Parker M",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112046/",
+   "topic": "aroma",
+   "addedAt": "2026-12-02",
+   "summaryPl": "Artykuł dotyczy rozpoznawania zespołu stresu pourazowego (PTSD), różnicowania go z innymi zaburzeniami oraz zintegrowanego postępowania łączącego leczenie farmakologiczne z wsparciem stylu życia. Metodą był narracyjny przegląd literatury, w którym wybrano prace istotne dla praktyki pielęgniarki psychiatrycznej, a wyniki zebrano według powtarzających się tematów, takich jak opieka uwzględniająca traumę, regulacja emocji czy edukacja pacjenta. Autorzy wskazują, że połączenie leczenia farmakologicznego z zasadami medycyny stylu życia może pomóc w łagodzeniu objawów, zapobieganiu nawrotom i długoterminowym powrocie do zdrowia.",
+   "titlePl": "Rozpoznawanie zespołu stresu pourazowego oraz włączanie tolerancji stresu, ćwiczeń fizycznych, aromaterapii i leczenia farmakologicznego do zintegrowanej opieki psychiatrycznej: przegląd integracyjny",
+   "takeaway": "Streszczenie nie zawiera wyników dotyczących olejków eterycznych, mimo że aromaterapia jest wymieniona w tytule, dlatego nie można na jego podstawie przypisywać olejkom roli w leczeniu PTSD. Osoby z objawami PTSD powinny być kierowane do lekarza lub psychoterapeuty, a aromaterapeutka powinna unikać sugerowania, że olejki mogą zastąpić lub uzupełniać taką opiekę."
+  },
+  {
+   "id": "pm:43115975",
+   "source": "pubmed",
+   "title": "Sustainable edible coatings from naturally derived waxes for fruit preservation applications",
+   "journal": "RSC Adv",
+   "date": "2026-11-30",
+   "authors": "Pathak A, Solanki M, Rana S i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43115975/",
+   "topic": "eo",
+   "addedAt": "2026-12-02",
+   "summaryPl": "Przegląd dotyczy jadalnych powłok wytwarzanych z naturalnych wosków, takich jak wosk pszczeli, karnauba czy wosk candelilla, stosowanych do przedłużania trwałości owoców po zbiorze. Autorzy omówili skład, sposób nanoszenia i działanie tych powłok na owoce. Według przeglądu powłoki działają jak częściowo przepuszczalna bariera, ograniczając utratę wilgoci i wymianę gazów, co może wydłużyć przydatność owoców do sprzedaży o 7 do 15 dni. Wspomniano też, że do takich powłok można dodawać składniki bioaktywne, w tym olejki eteryczne, uzyskując działanie przeciwdrobnoustrojowe.",
+   "titlePl": "Trwałe jadalne powłoki z naturalnych wosków do ochrony owoców",
+   "takeaway": "Streszczenie dotyczy żywności i ochrony owoców, a nie stosowania olejków na skórze czy w aromaterapii, więc nie należy przenosić tych danych na praktykę kosmetyczną lub wellness. Podane zakresy wydłużenia trwałości pochodzą z przeglądu prac, a w streszczeniu nie podano stężeń olejków ani informacji o ich bezpieczeństwie."
+  },
+  {
+   "id": "pm:43112315",
+   "source": "pubmed",
+   "title": "Plant-derived, semi-synthetic, and nature-inspired antitrematodal agents in schistosomiasis and fascioliasis: Activities, evidence gaps, and translational barriers",
+   "journal": "PLoS Negl Trop Dis",
+   "date": "2026-11-30",
+   "authors": "Czajkowska A",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43112315/",
+   "topic": "eo",
+   "addedAt": "2026-12-02",
+   "summaryPl": "Artykuł omawia choroby tropikalne wywoływane przez przywry Schistosoma i Fasciola oraz możliwości działania związków pochodzenia roślinnego, ich półsyntetycznych pochodnych i inspirowanych naturą substancji syntetycznych. Autorzy przeprowadzili krytyczny przegląd narracyjny badań nad wyciągami roślinnymi, olejkami eterycznymi i wybranymi związkami. Najwięcej dowodów na działanie wobec młodych postaci pasożytów dotyczy endoperoksydów, a wiele badań pozostaje na etapie przedklinicznym. Autorzy podkreślają, że olejki eteryczne i wyciągi mają ograniczenia wynikające ze zmienności składu, niepewnego przypisania działania konkretnym składnikom i słabo poznanych zależności dawka-ekspozycja.",
+   "titlePl": "Pochodzenia roślinnego, półsyntetyczne i inspirowane naturą środki przeciwko przywrach w schistosomozie i fascjolozie: działanie, luki w dowodach i bariery translacyjne",
+   "takeaway": "Streszczenie wskazuje, że olejki eteryczne są na tym etapie badań źródłem inspiracji, a nie gotowym sposobem leczenia pasożytniczych chorób, a przeciwpasożytnicze leki pierwszego rzutu pozostają podstawą terapii. Ze względu na przedkliniczny charakter większości danych i brak walidacji w badaniach klinicznych nie należy przedstawiać olejków jako środka przeciw przywrom ani sugerować ich stosowania zamiast leczenia zleconego przez lekarza."
+  },
+  {
+   "id": "pm:43111460",
+   "source": "pubmed",
+   "title": "Evolutionary genomics and molecular breeding of tea tree (Melaleuca alternifolia): a synthesis of evolutionary, genomic, and biotechnological approaches",
+   "journal": "Planta",
+   "date": "2026-11-30",
+   "authors": "Mudasir M, Javed MU, Mahmood T i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43111460/",
+   "topic": "eo",
+   "addedAt": "2026-12-02",
+   "summaryPl": "Przegląd dotyczy drzewa herbacianego (Melaleuca alternifolia), z którego pozyskuje się olejek eteryczny, i łączy wiedzę o jego ewolucji z nowoczesnymi metodami hodowli. Analizy ewolucyjne wskazują pokrewieństwo z eukaliptusami, a gatunek ma 58 funkcjonalnych genów syntazy terpenowej (TPS), zwykle ułożonych w grupy obok siebie. Różnorodność chemiczna olejku zależy głównie od regionu genomu liczącego około 400 kb, a przegląd opisuje, jak markery molekularne i narzędzia genetyczne mogą wspierać selekcję roślin o lepszej wydajności i jakości olejku.",
+   "titlePl": "Genomika ewolucyjna i hodowla molekularna drzewa herbacianego (Melaleuca alternifolia): synteza podejść ewolucyjnych, genomicznych i biotechnologicznych",
+   "takeaway": "To przegląd wiedzy genetycznej o roślinie, a nie badanie skuteczności olejku w praktyce. Skład olejku z tego gatunku może się różnić w zależności od chemotypu, dlatego przy doradzaniu warto opierać się na podanym przez producenta składzie chemicznym konkretnej partii."
+  },
+  {
+   "id": "pm:43115863",
+   "source": "pubmed",
+   "title": "Coaxial electrospun core-shell PCL/CA nanofiber films loaded with myrtle essential oil for active packaging and cherry preservation",
+   "journal": "Food Chem X",
+   "date": "2026-11-20",
+   "authors": "Liu Q, Liang Y, Zhang Y i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43115863/",
+   "topic": "eo",
+   "addedAt": "2026-12-02",
+   "summaryPl": "Badanie dotyczy folii z nanowłókien o budowie rdzeń-otoczka, wytworzonych z octanu celulozy (CA) i polikaprolaktonu (PCL), z dodatkiem olejku mirtowego (MEO), a celem było wydłużenie trwałości owoców po zbiorze. W testach laboratoryjnych folia wykazała dobrą wytrzymałość, większą hydrofobowość, aktywność przeciwutleniającą i działanie wobec wybranych bakterii oraz dobrą biokompatybilność w badaniu na komórkach. W 12-dniowym doświadczeniu z wiśniami folia ograniczała ubytek masy i lepiej utrzymywała jędrność oraz parametry jakościowe owoców w porównaniu z kontrolą.",
+   "titlePl": "Koncentryczne nanowłókna PCL/CA z olejkiem mirtowym, wytwarzane elektroprzędzeniem, jako aktywne opakowanie do konserwacji wiśni",
+   "takeaway": "Wyniki pochodzą z badań laboratoryjnych nad materiałem opakowaniowym oraz z jednego doświadczenia na wiśniach, więc nie przenoszą się bezpośrednio na zastosowania olejku mirtowego u ludzi. Nie należy ich traktować jako dowodu na działanie olejku w kosmetyce czy aromaterapii."
+  },
+  {
+   "id": "pm:43115801",
+   "source": "pubmed",
+   "title": "Short communication - Productive performance and feed intake of beef cattle fed essential oils plus 25-hydroxyvitamin D3 or monensin plus virginiamycin in a commercial feedlot: analysis from a commercial feedyard database",
+   "journal": "Transl Anim Sci",
+   "date": "2026-11-20",
+   "authors": "Gonçalves JCC, Valente ÉEL, Rabelo LDS i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43115801/",
+   "topic": "eo",
+   "addedAt": "2026-12-02",
+   "summaryPl": "Badanie analizowało dane z dużej brazylijskiej fermy tuczu bydła, porównując pakiet olejków eterycznych z 25-hydroksywitaminą D3 (CRINA + HyD) z mieszanką monensyny i wirginiamycyny, u łącznie 22 500 zwierząt rozmieszczonych w 102 zagrodach. Przy pakiecie CRINA + HyD zwierzęta pobierały więcej suchej masy paszy, miały wyższy średni przyrost dzienny i wyższą masę tuszy, przy braku różnic w wydajności paszy. Autorzy wiążą lepsze wyniki głównie z większym pobraniem suchej masy i energii.",
+   "titlePl": "Wyniki produkcyjne i pobranie paszy przez bydło opasowe żywione olejkami eterycznymi z 25-hydroksywitaminą D3 lub monensyną z wirginiamycyną w komercyjnym tuczu: krótka komunikacja z analizy bazy danych fermy",
+   "takeaway": "Dotyczy to wyłącznie bydła opasowego w warunkach fermy i opiera się na analizie danych z jednego gospodarstwa, a nie na kontrolowanym badaniu. Wyniki nie mają znaczenia dla stosowania olejków eterycznych u ludzi i nie należy ich przenosić na aromaterapię."
+  },
   {
    "id": "pm:43109100",
    "source": "pubmed",
