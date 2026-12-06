@@ -1,6 +1,51 @@
 {
- "updatedAt": "2026-12-05T14:01:09.414Z",
+ "updatedAt": "2026-12-06T14:11:55.971Z",
  "items": [
+  {
+   "id": "pm:43143054",
+   "source": "pubmed",
+   "title": "Functionally enhanced 3D-printed bilayer films of anise essential oil nano-emulsion and carbon quantum dots for active food packaging",
+   "journal": "Food Chem",
+   "date": "2026-12-03",
+   "authors": "Li C, Chen C, Huang Q i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43143054/",
+   "topic": "eo",
+   "addedAt": "2026-12-06",
+   "summaryPl": "Badanie dotyczyło opakowań spożywczych z dwiema warstwami, zawierających nanoemulsję olejku anyżowego oraz kropki węglowe pochodzące z tamaryndowca. Folie wytworzono metodą druku 3D z chitozanu i alginianu sodu, a następnie sprawdzano ich właściwości mechaniczne, strukturalne, barierowe, antyoksydacyjne i antybakteryjne. Zoptymalizowana folia wykazała dużą wytrzymałość mechaniczną, stabilność termiczną i hydrofobowość, a po 15 dniach zachowała 29% olejku. W testach na mandarynce cukrowej ograniczała psucie się owoców podczas przechowywania.",
+   "titlePl": "Funkcjonalnie wzbogacone dwuwarstwowe folie drukowane w technologii 3D z nanoemulsją olejku anyżowego i kropkami węglowymi (carbon quantum dots) do aktywnych opakowań spożywczych",
+   "takeaway": "To badanie materiałowe prowadzone w warunkach laboratoryjnych, dotyczące opakowań, a nie zastosowań olejków u ludzi. Wyniki na jednym rodzaju owoców są wstępne i nie gwarantują podobnego efektu w praktyce."
+  },
+  {
+   "id": "pm:43140612",
+   "source": "pubmed",
+   "title": "Synergistic combination of essential oils and nisin as a hurdle technology strategy for controlling spoilage and pathogenic microorganisms in fresh cheese-mimicking matrix",
+   "journal": "Front Antibiot",
+   "date": "2026-11-20",
+   "authors": "Rodrigues RC, Mendes TAO, Fonseca MCM i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43140612/",
+   "topic": "eo",
+   "addedAt": "2026-12-06",
+   "summaryPl": "Badanie sprawdzało działanie przeciwbakteryjne trzech handlowych olejków eterycznych (goździkowego, rozmarynowo-pieprzowego i bazyliowego afrykańskiego) połączonych z nizyną wobec Pseudomonas sp. oraz Staphylococcus aureus ATCC 14458. Oceniano skład olejków metodą GC-MS, wielkość i stabilność nanoemulsji, a także MIC, MBC i interakcje w teście szachownicowym, po czym wybrane połączenia testowano w matrycy imitującej ser przez 25 dni. Nizyna sama nie działała na Pseudomonas sp., natomiast połączenia olejków z nizyną wykazywały efekt synergiczny wobec S. aureus oraz, dla olejku goździkowego i bazyliowego, wobec Pseudomonas sp. W streszczeniu podano wyniki w testach laboratoryjnych, a wyniki w matrycy serowej nie zostały w nim pokazane.",
+   "titlePl": "Synergistyczne połączenie olejków eterycznych i nizyny jako strategia technologii przeszkód (hurdle technology) do kontroli mikroorganizmów psujących i chorobotwórczych w świeżym serze modelowym",
+   "takeaway": "Są to badania laboratoryjne na wyhodowanych szczepach bakterii i w modelowej matrycy, a nie na realnych produktach mlecznych. Ponieważ streszczenie urywa się przed wynikami w matrycy serowej, nie należy przenosić tych danych na żywność bez pełnego tekstu i dalszych badań."
+  },
+  {
+   "id": "pm:43144118",
+   "source": "pubmed",
+   "title": "Expert Consensus on Herbal Interventions for Stress, Sleep, and Immune Health: Insights From Middle Eastern, African, and Global Studies",
+   "journal": "Cureus",
+   "date": "2026-11-05",
+   "authors": "Zotor FB, El-Hodhod MAA, Mohamed SKED i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43144118/",
+   "topic": "sleep",
+   "addedAt": "2026-12-06",
+   "summaryPl": "Artykuł dotyczył zaleceń na temat ziół stosowanych przy stresie, śnie i odporności w regionie Bliskiego Wschodu i Afryki. Pięciu ekspertów z różnych dziedzin uzgadniało stanowiska metodą Delphi, w anonimowym głosowaniu, przyjmując zgodę przy co najmniej 80%. Osiem... Ostatecznie przyjęto jedenaście stwierdzeń, zgodnie z którymi zioła, takie jak lawenda, rumianek czy melisa, mogą być uzupełnieniem terapii konwencjonalnych, choć potrzebne są jaśniejsze wytyczne dotyczące dawkowania i bezpieczeństwa.",
+   "titlePl": "Konsensus ekspertów dotyczący ziołowych interwencji w zakresie stresu, snu i odporności: wnioski z badań z regionu Bliskiego Wschodu, Afryki i badań globalnych",
+   "takeaway": "Wnioski opierają się na opinii pięciu ekspertów, a nie na szerokich badaniach, więc stanowią ograniczenie dla ich mocy dowodowej. Zioła nie zastępują leczenia zalecanego przez lekarza, a osoby wrażliwe wymagają szczególnej ostrożności i konsultacji."
+  },
   {
    "id": "pm:43138934",
    "source": "pubmed",
