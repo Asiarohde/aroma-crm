@@ -1,6 +1,69 @@
 {
- "updatedAt": "2026-12-06T14:11:55.971Z",
+ "updatedAt": "2026-12-07T16:41:08.204Z",
  "items": [
+  {
+   "id": "pm:43145621",
+   "source": "pubmed",
+   "title": "Non-Pharmacological Interventions for Postoperative Pain Management by Nurses: An Umbrella Review",
+   "journal": "Eur J Pain",
+   "date": "2027-01",
+   "authors": "Giesberts M, Geense W, Kroesen-Langenkamp N i in.",
+   "types": [
+    "przegląd systematyczny",
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145621/",
+   "topic": "aroma",
+   "addedAt": "2026-12-07",
+   "summaryPl": "Autorzy zebrali i ocenili wyniki 54 przeglądów systematycznych dotyczących metod niefarmakologicznych, które mogą zmniejszać ból po operacji i zapotrzebowanie na opioidy u pacjentów hospitalizowanych. Analizowano dziewięć kategorii interwencji, w tym muzykę, masaż, TENS, aromaterapię i wirtualną rzeczywistość. Najbardziej spójne dane dotyczyły zmniejszenia bólu przy masażu, TENS i pasach brzusznych, a przy ograniczeniu opioidów przy TENS i muzyce. Aromaterapia miała mniej spójne wyniki, a wielkości efektów były zazwyczaj małe, przy czym jakość metodologiczna większości przeglądów (81%) była krytycznie niska.",
+   "titlePl": "Niefarmakologiczne interwencje w leczeniu bólu pooperacyjnego prowadzonym przez pielęgniarki: przegląd typu parasolowego",
+   "takeaway": "Aromaterapia w tym przeglądzie dawała mniej spójne wyniki niż inne metody, a jakość części badań była niska, więc nie można na tej podstawie przypisywać jej pewnego działania przeciwbólowego. Wyniki nie stanowią wskazówki do leczenia bólu pooperacyjnego, a wszelkie decyzje powinien podejmować zespół medyczny."
+  },
+  {
+   "id": "pm:43145780",
+   "source": "pubmed",
+   "title": "Vancomycin-Loaded Artemisia absinthium Double Nanoemulsion as a Novel Antimicrobial Platform Against Methicillin-Resistant Staphylococcus aureus ",
+   "journal": "Drug Dev Ind Pharm",
+   "date": "2026-12-06",
+   "authors": "Tayeb HH, Hasaballah N, Alghamdi S i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145780/",
+   "topic": "eo",
+   "addedAt": "2026-12-07",
+   "summaryPl": "Badacze połączyli wankomycynę z nanoemulsją olejku eterycznego Artemisia absinthium w strukturze podwójnej nanoemulsji typu woda-w-oleju-w-wodzie, aby sprawdzić jej działanie wobec gronkowca złocistego opornego na metycylinę (MRSA). Nanoemulsje badano w warunkach laboratoryjnych, mierząc m.in. najmniejsze stężenie hamujące wzrost bakterii oraz szybkość działania w czasie. Połączenie obniżyło potrzebne stężenia zarówno olejku, jak i antybiotyku, a współdziałanie oceniono jako obojętne lub bliskie synergii. Podwójna nanoemulsja działała szybciej i dłużej niż sama nanoemulsja olejku.",
+   "titlePl": "Podwójna nanoemulsja z wankomycyną i olejkiem z Artemisia absinthium jako nowa platforma przeciwbakteryjna wobec MRSA",
+   "takeaway": "To badanie laboratoryjne, przeprowadzone na bakteriach poza organizmem człowieka, więc jego wyniki nie przekładają się bezpośrednio na bezpieczeństwo ani skuteczność stosowania olejku u ludzi. Nie należy traktować tych danych jako podstawy do stosowania olejku w leczeniu zakażeń."
+  },
+  {
+   "id": "pm:43144594",
+   "source": "pubmed",
+   "title": "Comparative chemical profiling and antiproliferative activity of essential oils, hydrosols, and oleoresins from Berberis lycium Royle",
+   "journal": "Nat Prod Res",
+   "date": "2026-12-06",
+   "authors": "Riaz M, Ahmad S, Shahid S i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43144594/",
+   "topic": "eo",
+   "addedAt": "2026-12-07",
+   "summaryPl": "Badanie dotyczyło składu chemicznego i działania hamującego wzrost komórek nowotworowych trzech rodzajów wyciągów z Berberis lycium Royle: olejku eterycznego, hydrolatu i oleożywicy. Próbki pochodziły z różnych miejsc zbioru i z różnych części rośliny (kora korzeni, owoce, liście). Skład analizowano metodą GC-MS, która wykryła od 4 do 60 związków zależnie od próbki, a wzrost linii komórkowej raka jelita grubego HCT116 sprawdzano testem SRB. Najsilniejsze działanie hamujące wykazały oleożywice OR1 i OR2.",
+   "titlePl": "Porównawcze profilowanie chemiczne i aktywność antyproliferacyjna olejków eterycznych, hydrolatów i oleożywic z Berberis lycium Royle",
+   "takeaway": "Badanie prowadzono w warunkach laboratoryjnych na linii komórkowej, więc jego wyniki nie mówią nic o działaniu u ludzi ani o bezpieczeństwie stosowania. Nie należy przenosić ich na zastosowania w praktyce aromaterapeutycznej ani wiązać z korzyściami zdrowotnymi."
+  },
+  {
+   "id": "pm:43145305",
+   "source": "pubmed",
+   "title": "Ecotype-dependent drought responses in Ziziphora clinopodioides: from trichome development to pulegone biosynthesis",
+   "journal": "BMC Plant Biol",
+   "date": "2026-09-17",
+   "authors": "Moradi M, Nazeri V, Shokrpour M i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43145305/",
+   "topic": "eo",
+   "addedAt": "2026-12-07",
+   "summaryPl": "Badano, jak susza wpływa na gęstość trichomów gruczołowych, związki fenolowe, zawartość i skład olejku eterycznego u pięciu ekotypów Ziziphora clinopodioides. Rośliny podlewano prawidłowo lub wstrzymywano podlewanie w fazie wegetatywnej (długa susza) albo w fazie kwitnienia (krótka susza), a w jednym ekotypie analizowano ekspresję genów związanych z biosyntezą pulegonu. Długa susza wyraźnie zwiększała gęstość trichomów i zawartość olejku, który wzrósł o 63%, osiągając 1,93% (v/w), przy czym reakcje różniły się między ekotypami. Zawartość pulegonu rosła w większości ekotypów, a w jednym z nich sięgnęła 53,02%.",
+   "titlePl": "Reakcje ekotypów Ziziphora clinopodioides na suszę: od rozwoju trichomów do biosyntezy pulegonu",
+   "takeaway": "Badanie dotyczy roślin uprawianych w określonych warunkach i wykazało duże różnice między ekotypami, więc skład olejku może silnie zależeć od pochodzenia rośliny i warunków uprawy. Wyniki nie pozwalają przewidzieć składu konkretnego olejku dostępnego na rynku, dlatego warto zwracać uwagę na dokumentację i pochodzenie surowca."
+  },
   {
    "id": "pm:43143054",
    "source": "pubmed",
