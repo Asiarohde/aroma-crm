@@ -1,6 +1,105 @@
 {
- "updatedAt": "2026-12-07T16:41:08.204Z",
+ "updatedAt": "2026-12-08T16:14:57.786Z",
  "items": [
+  {
+   "id": "pm:43149508",
+   "source": "pubmed",
+   "title": "Natural and Biobased Anti-Melanosis Strategies for Penaeid Shrimp: A Scoping Review of Mechanistic and Product-Level Validation",
+   "journal": "Compr Rev Food Sci Food Saf",
+   "date": "2027-01",
+   "authors": "Reyes Castillo N, Holler S, Birk F i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149508/",
+   "topic": "eo",
+   "addedAt": "2026-12-08",
+   "summaryPl": "Przegląd zakresowy dotyczy sposobów ograniczania melanozy, czyli wady jakościowej krewetek po zbiorze, za pomocą naturalnych i biopochodnych środków. Autorzy przeanalizowali 64 źródła, w tym publikacje i patenty, i sklasyfikowali je pod kątem dowodów mechanistycznych oraz testów na gotowym produkcie. Spośród 12 układów z olejkami eterycznymi 11 przetestowano na produkcie, ale żaden nie został porównany z wzorcem przemysłowym, a 9 z nich opierało się na pośrednich dowodach mechanizmu. Autorzy stwierdzili, że wyniki z testów enzymu nie przekładają się prosto na skuteczność w całych krewetkach.",
+   "titlePl": "Naturalne i biooparte strategie przeciw melanozie krewetek penaeidowych: przegląd zakresowy walidacji mechanistycznej i na poziomie produktu",
+   "takeaway": "Badanie dotyczy konserwacji żywności, a nie zastosowań olejków u ludzi, więc jego wyników nie należy przenosić na praktykę aromaterapeutyczną. Dla olejków eterycznych wskazuje ono na ograniczenie: brak porównania z wzorcem i w dużej części pośrednie dowody działania."
+  },
+  {
+   "id": "pm:43147300",
+   "source": "pubmed",
+   "title": "Zoonotic transmission of antibiotic-resistant bacteria in poultry farming: current trends and one health mitigation strategies",
+   "journal": "Arch Microbiol",
+   "date": "2026-12-07",
+   "authors": "de Almeida HF, Teixeira CRV, Brito CO i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43147300/",
+   "topic": "eo",
+   "addedAt": "2026-12-08",
+   "summaryPl": "Przegląd narracyjny dotyczy roli hodowli drobiu w rozprzestrzenianiu oporności na antybiotyki w środowisku i jej przenoszeniu na ludzi. Autorzy opisują, jak ściółka sprzyja rozprzestrzenianiu się bakterii oporniek, jak często wykrywane są patogeny z listy priorytetowych WHO oraz jak oceniają alternatywne metody, m.in. olejki eteryczne, kwasy organiczne, probiotyki i prebiotyki. Głównym wnioskiem jest, że obiecujące wyniki laboratoryjne wymagają potwierdzenia w dużych badaniach terenowych, zanim będzie wiadomo, czy takie rozwiązania realnie ograniczają oporność u ludzi.",
+   "titlePl": "Przenoszenie odpornych na antybiotyki bakterii z drobiu na ludzi: aktualne trendy i strategie w podejściu Jednego Zdrowia",
+   "takeaway": "Olejki eteryczne są w artykule jedną z możliwych alternatyw wskazywanych w hodowli zwierząt, a nie sprawdzonym rozwiązaniem. Wnioski mają charakter przeglądowy i opierają się głównie na badaniach laboratoryjnych, dlatego nie można na ich podstawie formułować zaleceń dotyczących praktyki poza hodowlą."
+  },
+  {
+   "id": "pm:43150427",
+   "source": "pubmed",
+   "title": "Transcriptomic analysis of the sprout-suppressive effects of cinnamaldehyde essential oil on sweet potato storage roots",
+   "journal": "J Sci Food Agric",
+   "date": "2026-12-07",
+   "authors": "Zeng Z, Chen D, Dai F i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43150427/",
+   "topic": "eo",
+   "addedAt": "2026-12-08",
+   "summaryPl": "Badanie dotyczyło wpływu cynamaldehydu, składnika olejku cynamonowego, na kiełkowanie korzeni spichrzowych batata po zbiorze. Autorzy zmierzyli straty masy, oddychanie, zawartość składników oraz aktywność genów związanych z hormonami i metabolizmem węglowodanów. Cynamaldehyd ograniczał kiełkowanie, straty masy i oddychanie, a także spowalniał rozkład skrobi, porównywalnie z substancją kontrolną stosowaną w praktyce. Wyniki wskazują na zmiany w ekspresji genów, co autorzy łączą z ochroną przed kiełkowaniem.",
+   "titlePl": "Analiza transkryptomiczna efektu hamującego kiełkowanie olejku eterycznego z cynamaldehydem na spichrzowe korzenie batata",
+   "takeaway": "Praca dotyczy przechowywania roślin uprawnych, jednej odmiany batata, a nie zastosowań olejków u ludzi, więc nie przenosi się bezpośrednio na praktykę aromaterapeutyczną. Wnioski ograniczają się do warunków tego eksperymentu i nie mówią nic o bezpieczeństwie stosowania olejku przez ludzi."
+  },
+  {
+   "id": "pm:43149979",
+   "source": "pubmed",
+   "title": "Nigella sativa (Black Seeds): Insights Into Its Constituents, Nutritive Significance Folk Uses, and Medicinal Potential",
+   "journal": "J Food Sci",
+   "date": "2026-12",
+   "authors": "Alshehri AAM, Ali SAA, Khalifa SAM i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149979/",
+   "topic": "eo",
+   "addedAt": "2026-12-08",
+   "summaryPl": "Przegląd opisuje skład chemiczny nasion Nigella sativa, zwanych czarnuszką, oraz ich zastosowania od dawna w kuchni i medycynie ludowej. Autorzy zebrali dane z kilku baz naukowych i wymienili wiele opisywanych właściwości, takich jak przeciwzapalne, przeciwcukrzycowe czy przeciwutleniające. Wskazali też, że za te właściwości mogą odpowiadać liczne związki bioaktywne, m.in. terpenoidy, flawonoidy i alkaloidy. Podsumowanie ma też pokazać ograniczenia i możliwości wykorzystania nasion jako składnika żywności funkcjonalnej.",
+   "titlePl": "Nigella sativa (czarnuszka): składniki, znaczenie odżywcze, tradycyjne zastosowania i potencjał leczniczy",
+   "takeaway": "Streszczenie jest pracą przeglądową i nie podaje siły dowodów dla poszczególnych właściwości, więc nie należy traktować opisanych efektów jako potwierdzonych. Ograniczeniem jest też brak informacji o badaniach klinicznych w samym streszczeniu, dlatego nie należy zalecać tej rośliny jako leku."
+  },
+  {
+   "id": "pm:43151186",
+   "source": "pubmed",
+   "title": "Alexiteric potential of Croton urucurana Baill. against Bothrops diporus venom",
+   "journal": "Exp Biol Med (Maywood)",
+   "date": "2026-11-23",
+   "authors": "Ojeda GA, Todaro JS, Rodríguez JP i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43151186/",
+   "topic": "eo",
+   "addedAt": "2026-12-08",
+   "summaryPl": "Badanie sprawdzało, czy wyciągi, olejki eteryczne i lateks rośliny Croton urucurana mogą ograniczać uszkodzenia tkanek wywołane jadem węża Bothrops diporus. Wykorzystano testy laboratoryjne oraz model na myszach, a materiał roślinny pochodził z wiosny i lata. Najwyraźniejszą aktywność wykazywał lateks zebrany latem, który hamował działanie jadu w testach i zmniejszał uszkodzenia skóry u myszy. Wyciągi polarne działały umiarkowanie, a odmienne sezony zbioru dawały podobne efekty lateksu.",
+   "titlePl": "Działanie alexiterapeutyczne Croton urucurana Baill. wobec jadu Bothrops diporus",
+   "takeaway": "Badanie ma charakter laboratoryjny i przedkliniczny, przeprowadzono je na komórkach i myszach, więc nie potwierdza działania u ludzi. Nie można go traktować jako zamiennika leczenia po ukąszeniu węża, które wymaga pilnej pomocy medycznej i surowicy przeciwjadowej."
+  },
+  {
+   "id": "pm:43149078",
+   "source": "pubmed",
+   "title": "Integrative therapies for symptom management in dementia from a palliative perspective: narrative review of systematic reviews and meta-analyses",
+   "journal": "Ann Palliat Med",
+   "date": "2026-11",
+   "authors": "Nixdorff N, Montagnini M, Lee PG",
+   "types": [
+    "przegląd",
+    "przegląd systematyczny"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43149078/",
+   "topic": "aroma",
+   "addedAt": "2026-12-08",
+   "summaryPl": "Artykuł dotyczy terapii zintegrowanych stosowanych wobec objawów behawioralnych i psychologicznych w demencji. Autorzy zebrali przeglądy systematyczne i metaanalizy opublikowane w latach 2015–czerwiec 2026, z pominięciem pojedynczych badań RCT. Najmocniejsze dowody dotyczyły stymulacji poznawczej, a masaż i aromaterapia wykazywały spójne krótkoterminowe korzyści w zakresie pobudzenia i depresji. Autorzy podkreślają, że efekty często utrzymywały się tylko w czasie leczenia.",
+   "titlePl": "Terapie zintegrowane w łagodzeniu objawów demencji z perspektywy opieki paliatywnej: przegląd narracyjny przeglądów systematycznych i metaanaliz",
+   "takeaway": "Aromaterapia pojawia się w tym przeglądzie jako metoda o krótkotrwałym działaniu, a pewność dowodów nie jest w streszczeniu opisana dla niej osobno, dlatego nie należy traktować jej jako sposobu leczenia demencji. Przy klientach z demencją warto kierować się zaleceniami lekarza lub opiekuna medycznego."
+  },
   {
    "id": "pm:43145621",
    "source": "pubmed",
