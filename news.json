@@ -1,6 +1,100 @@
 {
- "updatedAt": "2026-12-08T16:14:57.786Z",
+ "updatedAt": "2026-12-09T18:42:49.085Z",
  "items": [
+  {
+   "id": "pm:43158530",
+   "source": "pubmed",
+   "title": "Antibacterial and Antibiofilm Activities of Carvacrol-Rich Origanum vulgare Essential Oil, with Antivirulence Effects and In Silico Analysis of LasR and PqsR in a Multidrug-Resistant Pseudomonas aeruginosa Isolate",
+   "journal": "Lett Appl Microbiol",
+   "date": "2026-12-09",
+   "authors": "Heni S, Boughendjioua H, Becheker A i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43158530/",
+   "topic": "eo",
+   "addedAt": "2026-12-09",
+   "summaryPl": "Badanie oceniało działanie przeciwbakteryjne i hamujące tworzenie biofilmu olejku z Origanum vulgare bogatego w karwakrol wobec wielolekoopornych szczepów klinicznych: Staphylococcus aureus, Pseudomonas aeruginosa i Klebsiella pneumoniae. Sprawdzano też wpływ olejku na ruchliwość i produkcję pirocyjaniny u Pseudomonas aeruginosa oraz wykonano analizy komputerowe (dokowanie molekularne i 100-nanosekundową symulację dynamiki). Olejek wykazywał słabą do umiarkowanej aktywność przeciwbakteryjną, najsilniejszą wobec S. aureus (MIC 250 µg/mL), i istotnie hamował tworzenie biofilmu (o 55,36–73,44%). W modelach komputerowych karwakrol został wskazany jako prawdopodobnie główny związek odpowiedzialny za te efekty.",
+   "titlePl": "Aktywność przeciwbakteryjna i przeciwbiofilmowa olejku eterycznego z Origanum vulgare bogatego w karwakrol, efekty antywirulencyjne oraz analiza in silico białek LasR i PqsR w wielolekoopornym szczepie Pseudomonas aeruginosa",
+   "takeaway": "Wyniki pochodzą z badań laboratoryjnych i obliczeniowych na szczepach bakterii, bez badań na ludziach, więc nie przekładają się bezpośrednio na działanie w organizmie ani na leczenie zakażeń. Mają one jedynie charakter wstępny i nie wskazują praktycznego zastosowania."
+  },
+  {
+   "id": "pm:43154356",
+   "source": "pubmed",
+   "title": "Gas chromatography-mass spectrometry profiling and evaluation of anxiolytic-like activity of essential oils and selected constituents using a zebrafish larval model",
+   "journal": "Fitoterapia",
+   "date": "2026-12-08",
+   "authors": "Maphanga VB, Sandasi M, Kamatou GP i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43154356/",
+   "topic": "eo",
+   "addedAt": "2026-12-09",
+   "summaryPl": "Badanie łączyło skład chemiczny 62 komercyjnych olejków eterycznych z ich wpływem na zachowanie larw danio pręgowanego w teście przejścia między jasnym a ciemnym polem. Skład oznaczono metodą GC-MS/FID, a następnie oceniano, czy olejki wykazują efekt podobny do przeciwlękowego. Istotny efekt wykazały trzy olejki: z Boswellia carterii, Lavandula × burnatii i Pogostemon cablin. Jako możliwe kandydatki do dalszych badań wskazano kamfen, p-cymen, octan linalilu, linalol, trans-anetol i eukaliptol, przy czym najsilniejszy efekt zależny od stężenia wykazał kamfen.",
+   "titlePl": "Profilowanie metodą chromatografii gazowej ze spektrometrią mas oraz ocena działania podobnego do przeciwlękowego olejków eterycznych i wybranych składników na modelu larw danio pręgowanego",
+   "takeaway": "Jest to badanie wstępne, przeprowadzone na larwach ryb, czyli na modelu zwierzęcym, bez badań z udziałem ludzi, dlatego nie potwierdza działania uspokajającego ani przeciwlękowego u człowieka. Wskazane składniki wymagają dalszych badań, zanim można byłoby rozważać jakiekolwiek wnioski praktyczne."
+  },
+  {
+   "id": "pm:43154330",
+   "source": "pubmed",
+   "title": "Evaluation of Clove Bud Essential Oil and Organic Acid Solutions for Inactivating Salmonella on Inshell Pecans",
+   "journal": "J Food Prot",
+   "date": "2026-12-08",
+   "authors": "Afrin S, Gyawali R, Degala HL i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43154330/",
+   "topic": "eo",
+   "addedAt": "2026-12-09",
+   "summaryPl": "Badanie sprawdzało, czy olejek eteryczny z pąków goździka (CEO) oraz kwasy: askorbinowy, cytrynowy i mlekowy ograniczają Salmonella na orzechach pekan w skorupkach. Orzechy zakażone bakteriami traktowano roztworami przez 1, 5 i 10 minut, a także łączono olejek z kwasami. Najsilniejszy efekt dało połączenie olejku (0,2%) z kwasem mlekowym (0,3%) przez 10 minut, z redukcją o 3,94 log CFU na orzech. Roztwór łączony zachowywał skuteczność przez 30 dni zarówno w temperaturze pokojowej, jak i w lodówce.",
+   "titlePl": "Ocena olejku z goździka i roztworów kwasów organicznych do inaktywacji Salmonella na orzechach pekan w skorupkach",
+   "takeaway": "Badanie dotyczy bezpieczeństwa żywności i zostało przeprowadzone w warunkach laboratoryjnych na orzechach, dlatego nie opisuje stosowania olejków u ludzi, w aromaterapii ani na skórze. Z jego wyników nie wynika, że olejek goździkowy jest bezpieczny w innych zastosowaniach, a wszelkie decyzje w tym zakresie wymagają konsultacji ze specjalistą."
+  },
+  {
+   "id": "pm:43156407",
+   "source": "pubmed",
+   "title": "Surfactant-lipase-microwave-assisted extraction of Schizandrin A, Schizandrin B, and essential oil from Schisandra chinensis : process optimization, enrichment, and antioxidant activity",
+   "journal": "Front Nutr",
+   "date": "2026-11-24",
+   "authors": "Ji Y, Sun Y, Wang X i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43156407/",
+   "topic": "eo",
+   "addedAt": "2026-12-09",
+   "summaryPl": "Badanie dotyczyło jednoczesnego wyodrębniania schizandryny A, schizandryny B i olejku eterycznego z Schisandra chinensis. Zastosowano ekstrakcję wspomaganą surfaktantem, lipazą i mikrofalami, a warunki optymalizowano metodą Box-Behnken oraz wzbogacaniem w punkcie mętnienia. Dla obu schizandryn uzyskano wydajność ekstrakcji około 96%, a plony były wyższe niż przy ekstrakcji etanolem metodą refluksu. W badaniach in vitro związki wykazywały zdolność wymiatania wolnych rodników, a przewidywania farmakologii sieciowej wskazywały możliwy mechanizm przeciwutleniający.",
+   "titlePl": "Ekstrakcja z użyciem surfaktantu, lipazy i mikrofal schizandryny A, schizandryny B oraz olejku eterycznego z Schisandra chinensis: optymalizacja procesu, wzbogacanie i aktywność przeciwutleniająca",
+   "takeaway": "Wyniki dotyczą procesu technologicznego, badań w probówce i przewidywań komputerowych, a nie skuteczności u ludzi, dlatego nie pozwalają wnioskować o działaniu zdrowotnym olejku. Ze względu na ograniczenia badania warto traktować je jako informację o składzie surowca, a nie jako podstawę do zaleceń."
+  },
+  {
+   "id": "pm:43151925",
+   "source": "pubmed",
+   "title": "Pink pepper ( Schinus terebinthifolia Raddi, Anacardiaceae): nutritional components, phytochemical composition, food applications, and biological activities",
+   "journal": "Front Chem",
+   "date": "2026-11-23",
+   "authors": "Hamoy M, Cruz JN",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43151925/",
+   "topic": "eo",
+   "addedAt": "2026-12-09",
+   "summaryPl": "Przegląd opisuje pieprz różowy, czyli owoce Schinus terebinthifolia Raddi (Anacardiaceae), używany jako przyprawa oraz jako źródło olejków eterycznych i ekstraktów. Autorzy zestawiają dane o wartości odżywczej owoców, składzie olejków (głównie mono- i seskwiterpeny) oraz związkach nielotnych. Analizują także czynniki wpływające na zmienność składu, takie jak pochodzenie, dojrzałość owoców czy metoda ekstrakcji. Omawiają zastosowania kulinarne i technologiczne oraz wyniki badań nad aktywnością przeciwzakaźną, przeciwzapalną i inną.",
+   "titlePl": "Pieprz różowy (Schinus terebinthifolia Raddi, Anacardiaceae): składniki odżywcze, skład fitochemiczny, zastosowania w żywności i aktywność biologiczna",
+   "takeaway": "Skład olejku z pieprzu różowego zmienia się w zależności od pochodzenia i sposobu przetwarzania, więc jakość produktów może się różnić. Wiele opisanych aktywności pochodzi z badań wstępnych, dlatego nie należy traktować ich jako potwierdzonych korzyści zdrowotnych."
+  },
+  {
+   "id": "pm:43154761",
+   "source": "pubmed",
+   "title": "Sustainable starch-based nanofibrous membranes via electrospinning: structural design, processing engineering, and functional applications",
+   "journal": "Carbohydr Polym",
+   "date": "2026-11-22",
+   "authors": "Mo F, Wang M, Liang L i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43154761/",
+   "topic": "eo",
+   "addedAt": "2026-12-09",
+   "summaryPl": "Przegląd dotyczy nanowłóknistych membran ze skrobi, wytwarzanych metodą elektroprzędzenia. Takie materiały są biodegradowalne i mają dużą powierzchnię właściwą. Autorzy analizują, jak budowa skrobi (amyloza i amylopektyna), rozpuszczalnik i reologia roztworu wpływają na tworzenie włókien oraz ich właściwości, w tym rolę wiązań wodorowych, oddziaływań jonowych i sieciowania. Omawiają też zastosowania, m.in. opakowania do żywności z kapsułkowanymi olejkami eterycznymi i ich kontrolowane uwalnianie. Główny wniosek to ramowe spojrzenie na projektowanie i przetwarzanie tych membran.",
+   "titlePl": "Zrównoważone membrany nanowłókniste na bazie skrobi wytwarzane metodą elektroprzędzenia: projektowanie struktury, inżynieria procesu i zastosowania funkcjonalne",
+   "takeaway": "To przegląd literatury o materiałach, a nie badanie na ludziach. Opisane zastosowania olejków w opakowaniach dotyczą projektowania materiałów i nie potwierdzają skuteczności olejków w żywności ani w organizmie."
+  },
   {
    "id": "pm:43149508",
    "source": "pubmed",
