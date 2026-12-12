@@ -1,6 +1,102 @@
 {
- "updatedAt": "2026-12-11T21:44:27.797Z",
+ "updatedAt": "2026-12-12T20:26:55.115Z",
  "items": [
+  {
+   "id": "pm:43176873",
+   "source": "pubmed",
+   "title": "A Multi-Analytical Approach for the Chemical Profiling of Essential Oils (EOs): A Comparative Study of Commercial Rose, Jasmine, and Lotus EOs Using GC-MS, ESI-MS/MS, ATR-FTIR, Sensory Evaluation, and Emotional Response Analyses",
+   "journal": "Molecules",
+   "date": "2026-12-03",
+   "authors": "Di Matteo P, Rocco D, Taglieri I i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43176873/",
+   "topic": "aroma",
+   "addedAt": "2026-12-12",
+   "summaryPl": "Autorzy scharakteryzowali kilka komercyjnych olejków eterycznych (różanego, jaśminowego i lotosowego), stosując różne metody analityczne, w tym chromatografię gazową ze spektrometrią mas, spektrometrię mas ESI-MS/MS i spektroskopię ATR-FTIR, a także oceny sensoryczne i emocjonalne. Metodami chromatograficznymi zidentyfikowano 69 związków, w tym możliwe biomarkery kwiatowe, dodatki i substancje zakazane. Autorzy podkreślają, że połączenie metod daje pełniejszy obraz jakości, a standaryzacja i profilowanie są kluczowe dla aromaterapii opartej na dowodach.",
+   "titlePl": "Wieloanalityczne podejście do profilowania chemicznego olejków eterycznych (EO): badanie porównawcze komercyjnych olejków różanego, jaśminowego i lotosowego z użyciem GC-MS, ESI-MS/MS, ATR-FTIR oraz analiz sensorycznych i reakcji emocjonalnych",
+   "takeaway": "To badanie laboratoryjne dotyczy składu i jakości produktów, a nie ich skuteczności u ludzi, więc nie potwierdza efektów zdrowotnych. Warto zwracać uwagę na jakość i dokumentację olejku, ponieważ w badanych produktach wykryto m.in. dodatki i substancje zakazane."
+  },
+  {
+   "id": "pm:43177420",
+   "source": "pubmed",
+   "title": "Phytochemical Diversity and Bioactivity of Lavandula Species: An Evidence-Based Review Focused on Lavandula angustifolia ",
+   "journal": "Biology (Basel)",
+   "date": "2026-12-01",
+   "authors": "Yang Y, Zhang D, Li C i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43177420/",
+   "topic": "aroma",
+   "addedAt": "2026-12-12",
+   "summaryPl": "Przegląd dotyczy głównie lawendy wąskolistnej (Lavandula angustifolia), a dla porównania opisuje też kilka innych gatunków rodzaju Lavandula. Olejki eteryczne tych roślin są bogate w linalol i octan linalilu, a rośliny zawierają także flawonoidy i kwasy fenolowe. Autorzy podzielili dowody na trzy grupy: działanie wykazane głównie w badaniach laboratoryjnych i na zwierzętach, mechanizmy proponowane na podstawie badań komórkowych i zwierzęcych oraz zastosowania kliniczne oparte na wstępnych danych, takie jak aromaterapia jako wsparcie przy lęku, zaburzeniach snu i bólu po operacji. Autorzy podkreślają, że próby kliniczne były małe, a ryzyko uczulenia kontaktowego na olejek lawendowy nie powinno być pomijane.",
+   "titlePl": "Różnorodność fitochemiczna i aktywność biologiczna gatunków Lavandula: przegląd oparty na dowodach, skupiony na Lavandula angustifolia",
+   "takeaway": "Dowody na działanie lawendy pochodzą głównie z badań laboratoryjnych, komórkowych i na zwierzętach, a badania u ludzi były małe, więc traktuj aromaterapię lawendową jako ewentualne uzupełnienie, a nie sposób leczenia. Pamiętaj o ryzyku uczulenia kontaktowego, zwłaszcza przy kontakcie olejku ze skórą."
+  },
+  {
+   "id": "pm:43172651",
+   "source": "pubmed",
+   "title": "Room-Level Lavender Olfactory Enrichment and Fecal Glucocorticoid Metabolite Concentrations in Dutch Belted Rabbits (Oryctolagus cuniculus)",
+   "journal": "J Am Assoc Lab Anim Sci",
+   "date": "2026-12-01",
+   "authors": "Im EK, Jung Y, Guadiano P i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43172651/",
+   "topic": "sleep",
+   "addedAt": "2026-12-12",
+   "summaryPl": "Badanie sprawdzało, czy zapach lawendy rozpylany w pomieszczeniu dla królików laboratoryjnych zmniejsza stężenie metabolitów glikokortykoidów w kale, które odzwierciedlają niedawny poziom stresu. Badano 9 samców królików w schemacie A-B-A, obejmującym fazę kontrolną z wodą, fazę z olejkiem lawendowym i ponowną fazę kontrolną, każdą po 2 tygodnie. Główny wynik był taki, że ekspozycja na lawendę nie wiązała się ze spadkiem tych stężeń.",
+   "titlePl": "Ekspozycja na zapach lawendy w pomieszczeniu jako wzbogacenie środowiska a stężenia metabolitów glikokortykoidów w kale królików rasy Dutch Belted (Oryctolagus cuniculus)",
+   "takeaway": "Badanie przeprowadzono w laboratorium na małej grupie zwierząt, więc jego wynik ogranicza się do tych warunków i nie pozwala wnioskować o działaniu olejku lawendowego na stres. Nie należy na tej podstawie obiecywać uspokajającego efektu zapachu."
+  },
+  {
+   "id": "pm:43175812",
+   "source": "pubmed",
+   "title": "Plant Extracts and Gut Health in Weaned Piglets: Linking Exposure, Host Responses, and Microbial Function",
+   "journal": "Animals (Basel)",
+   "date": "2026-11-26",
+   "authors": "Zhou L, Wu H, Fu J i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43175812/",
+   "topic": "eo",
+   "addedAt": "2026-12-12",
+   "summaryPl": "Narracyjny przegląd oceniał badania żywieniowe na prosiętach, w których stosowano ekstrakty roślinne, w tym olejki eteryczne. Autorzy rozróżnili trzy możliwe wyjaśnienia podobnych efektów: bezpośrednie działanie na organizm, wkład mikrobioty oraz zmiany w spożyciu paszy lub wykorzystaniu składników odżywczych. Wskazali, że zmniejszenie biegunki nie zawsze idzie w parze z lepszym przyrostem masy, a przykłady ekstraktów pokazują różne kompromisy między tymi efektami.",
+   "titlePl": "Ekstrakty roślinne a zdrowie jelit u odsadzonych prosiąt: powiązanie ekspozycji, reakcji organizmu i funkcji mikrobioty",
+   "takeaway": "Przegląd dotyczy zwierząt hodowlanych i pasz, a nie aromaterapii u ludzi, więc jego wnioski nie są bezpośrednio przenoszalne na stosowanie olejków. Przy wyborze produktu warto kierować się konkretnym, określonym celem, bo ten sam ekstrakt może poprawić jeden wynik i pogorszyć inny."
+  },
+  {
+   "id": "pm:43176684",
+   "source": "pubmed",
+   "title": "Cardiovascular Pharmacology of Alpinia zerumbet : Preparation-Specific Evidence and Translational Challenges",
+   "journal": "Molecules",
+   "date": "2026-11-21",
+   "authors": "Zeng C, Chen L, Xie F i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43176684/",
+   "topic": "eo",
+   "addedAt": "2026-12-12",
+   "summaryPl": "Przegląd narracyjny ocenia badania nad wpływem preparatów i składników Alpinia zerumbet na układ krążenia, z uwzględnieniem rodzaju preparatu, modelu badawczego i mechanizmów. Dane z badań na izolowanych naczyniach krwionośnych i na zwierzętach wskazują na rozszerzanie naczyń i obniżanie ciśnienia krwi, jednak mechanizmy zależą od badanego preparatu. Wiele wyników pochodzi z jednego programu badawczego i ma charakter hipotez, a dane bezpieczeństwa są ograniczone; jedno 30-dniowe badanie na szczurach wykazało wzrost niektórych enzymów wątrobowych. Badania na ludziach są wstępne i nie potwierdzają trwałej skuteczności.",
+   "titlePl": "Farmakologia układu sercowo-naczyniowego Alpinia zerumbet: dowody zależne od preparatu i wyzwania translacyjne",
+   "takeaway": "Wyniki pochodzą głównie z badań na tkankach i zwierzętach, a u ludzi brak potwierdzonej skuteczności, więc nie należy traktować tej rośliny jako wsparcia dla serca lub ciśnienia krwi. Ryzyko interakcji z lekami nie zostało wyjaśnione, dlatego przed użyciem warto skonsultować się z lekarzem."
+  },
+  {
+   "id": "pm:43173413",
+   "source": "pubmed",
+   "title": "Volatile essential oils as a non-antibiotic strategy against bacteria causing urinary tract infections in companion animals",
+   "journal": "BMC Vet Res",
+   "date": "2026-09-23",
+   "authors": "Chambino I, Moita T, Sousa C i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43173413/",
+   "topic": "tea",
+   "addedAt": "2026-12-12",
+   "summaryPl": "Badanie in vitro sprawdzało, jak olejki z drzewa herbacianego (Melaleuca alternifolia), lawendy wąskolistnej (Lavandula angustifolia) i bergamotki (Citrus bergamia) działają na 12 szczepów bakterii wielolekoopornych wyizolowanych z moczu psów i kotów. Zastosowano zmodyfikowaną metodę krążkową, ekspozycję na pary olejków oraz oznaczanie minimalnych stężeń hamujących. Najsilniejsze działanie wykazał olejek z drzewa herbacianego, a olejek lawendowy był aktywny zwłaszcza wobec bakterii Gram-dodatnich, natomiast bergamotka działała słabo i niespójnie. Kontakt bezpośredni hamował bakterie silniej niż same opary, ale dwa olejki zachowały mierzalne działanie w fazie gazowej.",
+   "titlePl": "Lotne olejki eteryczne jako nieantybiotykowa strategia wobec bakterii powodujących infekcje dróg moczowych u zwierząt towarzyszących",
+   "takeaway": "To badanie laboratoryjne na małej liczbie szczepów bakterii, więc nie wynika z niego, że olejki skutecznie leczą infekcje dróg moczowych u zwierząt ani że mogą zastąpić antybiotyki czy wizytę u weterynarza. Wyniki z probówki nie przenoszą się automatycznie na organizm żywego zwierzęcia."
+  },
   {
    "id": "pm:43165242",
    "source": "pubmed",
