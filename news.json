@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-16T00:56:18.889Z",
+ "updatedAt": "2026-12-16T15:49:42.223Z",
  "items": [
+  {
+   "id": "pm:43194268",
+   "source": "pubmed",
+   "title": "Antifungal Activity and Mechanisms of Unsaturated Aliphatic Aldehyde Thiosemicarbazone Derivatives against Prochloraz-Resistant Penicillium italicum",
+   "journal": "J Agric Food Chem",
+   "date": "2026-12-16",
+   "authors": "Gao L, Li T, You M i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43194268/",
+   "topic": "eo",
+   "addedAt": "2026-12-16",
+   "summaryPl": "Badanie dotyczyło 23 pochodnych tiosemikarbazonów, przygotowanych z aldehydów lub ketonów pochodzących z roślinnych olejków eterycznych, i ich działania przeciwko szczepowi Penicillium italicum opornemu na prochlorazę. Dwa związki, C4 i C5, hamowały kiełkowanie zarodników i wzrost grzybni już przy stężeniu 5 μg/mL. W testach in vivo lepiej ograniczały niebieską pleśń cytrusów niż prochlorazą w tym samym stężeniu. Wykazano, że działały na błonę komórkową, wywoływały wzrost reaktywnych form tlenu i obniżały poziom ATP, prawdopodobnie przez hamowanie dehydrogenazy bursztynianowej (SDH).",
+   "titlePl": "Aktywność przeciwgrzybicza i mechanizmy działania pochodnych tiosemikarbazonów nienasyconych alifatycznych aldehydów wobec Penicillium italicum opornego na prochlorazę",
+   "takeaway": "Są to syntetyczne pochodne, a nie same olejki eteryczne, a wyniki pochodzą z badań nad patogenem roślin i testów na owocach, więc nie przekładają się bezpośrednio na praktykę aromaterapeutyczną. Nie wynika z nich żadne zastosowanie u ludzi."
+  },
   {
    "id": "pm:43191116",
    "source": "pubmed",
@@ -15,6 +30,36 @@
    "summaryPl": "Badanie retrospektywne oceniło wyniki leczenia pacjentów z rumieniowo-teleangiektatyczną postacią trądziku różowatego, u których stwierdzono obecność roztoczy Demodex. Analizowano dokumentację z prywatnej przychodni dermatologicznej z lat 2023-2024, a pacjenci stosowali recepturowy krem z iwermektyną oraz pielęgnację z 5% olejkiem z drzewa herbacianego, a także suplementy doustne. Po trzech miesiącach zanotowano istotne statystycznie zmniejszenie nasilenia Demodex (mediana z 3,0 do 1,0) oraz poprawę w ocenie zaczerwienienia; w streszczeniu nie podano pełnych wyników dotyczących świądu.",
    "titlePl": "Recepturowy miejscowy iwermektyna, D-pantenol, niacynamid i kwas hialuronowy połączone z pielęgnacją opartą na olejku z drzewa herbacianego oraz doustną suplementacją prebiotykami i probiotykami w rumieniowo-teleangiektatycznej postaci trądziku różowatego: badanie retrospektywne",
    "takeaway": "Był to badanie retrospektywne w jednej klinice, bez opisanej grupy porównawczej, a pacjenci otrzymywali kilka składników jednocześnie, więc nie da się przypisać poprawy samemu olejkowi z drzewa herbacianego. Trądzik różowaty wymaga oceny lekarza dermatologa, dlatego olejku nie należy polecać jako samodzielnej metody leczenia tej choroby."
+  },
+  {
+   "id": "pm:43186117",
+   "source": "pubmed",
+   "title": "Chitin Nanofibers from Anhydrous Acidic Deep Eutectic Solvent as Effective Pickering Emulsion Stabilizers with Potential for Food-System Application toward Long-Term Carvacrol Preservation",
+   "journal": "J Agric Food Chem",
+   "date": "2026-12-14",
+   "authors": "Li Y, Gan Z, Liu H i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43186117/",
+   "topic": "eo",
+   "addedAt": "2026-12-16",
+   "summaryPl": "Opracowano bezwodny rozpuszczalnik eutektyczny (chlorek choliny z kwasem polifosforowym), który w jednym etapie przekształca chitynę w nanowłókna, z wydajnością 92,08%. Nanowłókna zostały użyte jako stabilizatory emulsji Pickeringa z 10% karwakrolu w stosunku masowym 1:1. Emulsja utrzymała stabilną strukturę przez 28 dni przechowywania w temperaturze otoczenia, bez widocznego rozdzielania się oleju. Badanie wykazało też, że obecność wody zmienia przebieg reakcji, prowadząc przy kwasie fosforowym do silnej degradacji chityny.",
+   "titlePl": "Nanowłókna chitynowe z bezwodnego kwasowego głębokiego eutektycznego rozpuszczalnika jako skuteczne stabilizatory emulsji Pickeringa z perspektywą zastosowania w produktach spożywczych do długotrwałego zachowania karwakrolu",
+   "takeaway": "Badanie dotyczy stabilności emulsji w warunkach laboratoryjnych i nie pokazuje żadnych korzyści dla osób stosujących olejki. Wyniki nie przesądzają o bezpieczeństwie ani skuteczności karwakrolu w kosmetykach czy preparatach do stosowania na skórze, dlatego takie zastosowania wymagają oceny specjalisty."
+  },
+  {
+   "id": "pm:43184831",
+   "source": "pubmed",
+   "title": "Development and preliminary in vivo evaluation of a nanoemulsion containing Lippia origanoides essential oil as a post-milking antiseptic in dairy goats",
+   "journal": "Vet Res Commun",
+   "date": "2026-12-14",
+   "authors": "Nunes ACB, Bispo HGAR, de Paula Soares L i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43184831/",
+   "topic": "eo",
+   "addedAt": "2026-12-16",
+   "summaryPl": "Badanie dotyczyło opracowania nanoemulsji z olejkiem eterycznym z Lippia origanoides Kunth (LOEO) jako środka odkażającego strzyki kóz mlecznych po dojeniu, aby ograniczać zakażenia wymienia. Olejek otrzymano przez hydrodestylację, scharakteryzowano chemicznie (chemotyp karwakrolowy, 48,22%) i włączono do nanoemulsji, których trwałość monitorowano przez 240 dni. Wybraną formulację FOE40 sprawdzano najpierw in vitro pod kątem działania przeciwbakteryjnego i cytotoksyczności, a potem w dwóch badaniach na kozach: bezpieczeństwa (3 kozy) i wstępnej próbie skuteczności (15 kóz w trzech grupach po 5). Nanoenkapsulacja wiązała się z lepszym działaniem olejku w warunkach laboratoryjnych, a w badaniu na kozach po 5 minutach najmniej bakterii było po preparacie komercyjnym, natomiast po 2 godzinach nie stwierdzono istotnych różnic między preparatami. Streszczenie jest ucięte, więc wyniki dotycząc…",
+   "titlePl": "Opracowanie i wstępna ocena in vivo nanoemulsji zawierającej olejek eteryczny z Lippia origanoides jako antyseptyk po dojeniu u kóz mlecznych",
+   "takeaway": "To wstępne badanie z małą grupą zwierząt, częściowo prowadzone in vitro, więc jego wyniki mają istotne ograniczenia i nie pozwalają ocenić skuteczności nanoemulsji w praktyce ani uznać jej za lepszą od preparatów komercyjnych. Nie należy przenosić tych wyników na inne zwierzęta ani na inne zastosowania."
   },
   {
    "id": "pm:43186814",
@@ -92,6 +137,21 @@
    "summaryPl": "Badanie dotyczyło działania olejku eterycznego z liści Virola mollissima na komara Aedes aegypti, który przenosi wirusy denga, Zika i czikungunya. Autorzy sprawdzali, jak olejek wpływa na jaja, larwy i dorosłe samice, oraz analizowali jego skład chemiczny i zmiany w wyglądzie narażonych owadów, a także przeprowadzili komputerową ocenę zagrożeń jego głównych składników. Olejek hamował wylęganie się z jaj (do 100% przy stężeniach od 125 µg/mL), powodował śmierć larw i dorosłych samic, a w predykcji komputerowej wskazano brak mutagenności w teście Ames oraz możliwe ryzyko uczulenia skóry i toksyczności dla środowiska wodnego.",
    "titlePl": "Aktywność owadobójcza i zmiany morfologiczne u Aedes aegypti narażonych na olejek eteryczny z amazońskiej Virola mollissima",
    "takeaway": "To badanie laboratoryjne, które nie daje podstaw do stosowania tego olejku jako środka na owady w domu lub na skórze. Przewidywane ryzyko uczulenia skóry wymaga sprawdzenia w badaniach eksperymentalnych, dlatego warto informować klientów o ostrożności przy kontakcie olejków ze skórą."
+  },
+  {
+   "id": "pm:43193026",
+   "source": "pubmed",
+   "title": "Leaf stomata-inspired CO 2 /H 2 O-responsive aerogel for on-demand cinnamaldehyde release and preservation of fresh rice noodles",
+   "journal": "Food Res Int",
+   "date": "2026-12-03",
+   "authors": "Xu W, Qin H, Mo X i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43193026/",
+   "topic": "eo",
+   "addedAt": "2026-12-16",
+   "summaryPl": "Autorzy opracowali kompozytowy aerogel, który uwalnia cynamaldehyd w odpowiedzi na stężenie CO2 i wilgoci, podobnie jak szparki liści reagują na warunki otoczenia. Materiał powstał z tlenku grafenu i chitozanu, a cynamaldehyd związano reakcją zasady Schiffa, następnie dodano polimer reagujący na CO2. W warunkach przechowywania świeżego makaronu ryżowego trwałość wydłużyła się z mniej niż 12 godzin do 48 godzin. Obliczenia DFT sugerowały, że polimer zwiększa powinowactwo materiału do CO2 i poprawia precyzję uwalniania.",
+   "titlePl": "Aerogel reagujący na CO2/H2O, inspirowany aparatami szparkowymi liści, do uwalniania cynamaldehydu na żądanie i konserwacji świeżego makaronu ryżowego",
+   "takeaway": "Badanie dotyczy materiału do konserwacji żywności, a nie zastosowań zdrowotnych czy kosmetycznych, i zostało przeprowadzone w warunkach laboratoryjnych. Wyniki nie uzasadniają przenoszenia tego rozwiązania na praktykę doradczą dotyczącą olejków eterycznych."
   },
   {
    "id": "pm:43183646",
