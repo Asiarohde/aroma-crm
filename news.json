@@ -1,6 +1,36 @@
 {
- "updatedAt": "2026-12-18T10:57:14.997Z",
+ "updatedAt": "2026-12-19T10:28:36.769Z",
  "items": [
+  {
+   "id": "pm:43209902",
+   "source": "pubmed",
+   "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
+   "journal": "Alzheimers Dement",
+   "date": "2026-12",
+   "authors": "Niennattrakul Y, Trakulyingcharoen R",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43209902/",
+   "topic": "aroma",
+   "addedAt": "2026-12-19",
+   "summaryPl": "Artykuł opisuje projekt pokojowego sprayu zapachowego „Memories”, przeznaczonego do wspierania nastroju osób z demencją i ograniczania nieprzyjemnych zapachów w placówkach opiekuńczych. Autorzy połączyli przegląd literatury z badaniami laboratoryjnymi, w których porównywano rozprzestrzenianie się i utrzymywanie zapachu za pomocą elektronicznego nosa oraz oceniano intensywność zapachu w skali 10-punktowej co 10 minut, w pomieszczeniu o objętości 42 m³ i z udziałem 10 osób. Mieszanka olejków (rozmaryn, jałowiec pospolity, pomelo, pelargonia wonna i bergamota) była wyraźnie wyczuwalna od razu po zastosowaniu, a odczuwalna intensywność zapachu spadała o około 45% w ciągu 60 minut. Streszczenie nie podaje wyników dotyczących zachowań ani samopoczucia osób z demencją, ponieważ jest urwane w tym miejscu.",
+   "titlePl": "Streszczenie suplementu: Opieka nad osobami z demencją a czynniki psychospołeczne",
+   "takeaway": "To badanie laboratoryjne, przeprowadzone w jednym pomieszczeniu i na niewielkiej grupie 10 osób, więc wyniki mają charakter wstępny i ograniczony. Z podanego streszczenia nie wynika, czy taki spray wpływa na nastrój lub zachowanie osób z demencją, dlatego nie należy obiecywać takich korzyści."
+  },
+  {
+   "id": "pm:43211112",
+   "source": "pubmed",
+   "title": "β-Caryophyllene-Rich Essential Oil From Croton dongnaiensis Aerial Parts: Chemical Composition and In Vitro Cytotoxic, Antioxidant, and α-Glucosidase Inhibitory Activities",
+   "journal": "Chem Biodivers",
+   "date": "2026-12",
+   "authors": "Le TQ, Tran TD, Le AT i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43211112/",
+   "topic": "eo",
+   "addedAt": "2026-12-19",
+   "summaryPl": "Badanie dotyczyło składu chemicznego olejku eterycznego z części nadziemnych rośliny Croton dongnaiensis, która jest używana w wietnamskiej medycynie tradycyjnej, oraz jego wstępnej aktywności w warunkach laboratoryjnych. Olejek otrzymano przez hydrodestylację i zbadano metodą chromatografii gazowej z spektrometrią mas (GC-MS), a następnie testowano na komórkach HepG2, w teście DPPH oraz na α-glukozydazie z drożdży. Zidentyfikowano 33 związki, z dominującym β-kariofilenem (65,98%) i α-humulenem (18,48%), a olejek wykazywał działanie cytotoksyczne wobec komórek HepG2, słabe do umiarkowanego działanie antyoksydacyjne oraz hamowanie α-glukozydazy. Autorzy zaznaczyli, że badanie jest pierwszym opisem tego olejku, ale jego wyniki są wstępne i wymagają dalszych badań.",
+   "titlePl": "Olejek eteryczny bogaty w β-kariofilen z części nadziemnych Croton dongnaiensis: skład chemiczny oraz aktywność cytotoksyczna, antyoksydacyjna i hamująca α-glukozydazę in vitro",
+   "takeaway": "Wyniki pochodzą wyłącznie z badań in vitro, na jednej partii rośliny i jednej linii komórkowej, więc nie przekładają się bezpośrednio na działanie u ludzi. Nie ma podstaw, by na tej podstawie zalecać ten olejek w jakimkolwiek celu leczniczym."
+  },
   {
    "id": "pm:43207531",
    "source": "pubmed",
