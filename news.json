@@ -1,6 +1,21 @@
 {
- "updatedAt": "2026-12-19T10:28:36.769Z",
+ "updatedAt": "2026-12-20T10:36:26.155Z",
  "items": [
+  {
+   "id": "pm:43213603",
+   "source": "pubmed",
+   "title": "The Antibacterial Effect of Eight Selected Essential Oils Against Streptococcus mutans : An In Vitro Pilot Study",
+   "journal": "Oral (Basel)",
+   "date": "2025-12-01",
+   "authors": "Muntean I, Rusu LC, Ardelean LC i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43213603/",
+   "topic": "eo",
+   "addedAt": "2026-12-20",
+   "summaryPl": "Badanie dotyczyło działania przeciwbakteryjnego ośmiu olejków eterycznych, m.in. cynamonowego, z drzewa herbacianego, miętowego, eukaliptusowego i z trawy cytrynowej, wobec bakterii Streptococcus mutans, uznawanej za ważny patogen w chorobach jamy ustnej. Skład olejków oznaczono metodą chromatografii gazowej ze spektrometrią mas, a same testy wykonano in vitro na próbkach śliny dziewięciu pacjentów z aktywną próchnicą, mierząc strefy zahamowania wzrostu bakterii oraz stężenia hamujące i bakteriobójcze. Wszystkie badane olejki wykazały aktywność wobec S. mutans, a najsilniej działał olejek miętowy (Mentha spicata), następnie eukaliptusowy, z drzewa herbacianego i z trawy cytrynowej.",
+   "titlePl": "Działanie przeciwbakteryjne ośmiu wybranych olejków eterycznych wobec Streptococcus mutans: wstępne badanie in vitro",
+   "takeaway": "To ograniczone badanie in vitro, czyli w warunkach laboratoryjnych, na małej próbce śliny od dziewięciu osób, więc nie pokazuje, jak olejki działają w jamie ustnej człowieka ani jakie jest ich bezpieczeństwo. Nie należy na tej podstawie zalecać olejków do jamy ustnej ani traktować ich jako zamiennika leczenia stomatologicznego."
+  },
   {
    "id": "pm:43209902",
    "source": "pubmed",
