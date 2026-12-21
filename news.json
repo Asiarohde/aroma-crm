@@ -1,6 +1,53 @@
 {
- "updatedAt": "2026-12-20T10:36:26.155Z",
+ "updatedAt": "2026-12-21T12:37:56.436Z",
  "items": [
+  {
+   "id": "pm:43218066",
+   "source": "pubmed",
+   "title": "Clinical Applications of Cedarwood Essential Oil in Humans: A Systematic Review",
+   "journal": "Clin Nurs Res",
+   "date": "2026-12-20",
+   "authors": "Diogo Gonçalves S, Miranda N, Caramelo A",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43218066/",
+   "topic": "aroma",
+   "addedAt": "2026-12-21",
+   "summaryPl": "Artykuł dotyczył tego, czy wdychanie olejku z drewna cedrowego (aromaterapia) wpływa na objawy psychiczne, zachowanie i wybrane parametry fizjologiczne u osób zdrowych i chorych. Autorzy przeszukali bazy PubMed, Web of Science i Scopus do stycznia 2026 roku i ocenili ryzyko błędu w badaniach. Do analizy weszły trzy badania z łączną liczbą 71 uczestników, a wyniki zestawiono opisowo, bez metaanalizy. Główne wyniki to zmniejszenie odczuwanego stresu i objawów depresyjnych u studentów, mniejsze nasilenie objawów behawioralnych i psychicznych oraz obciążenia opiekunów u osób z demencją typu Alzheimera (bez poprawy funkcji poznawczych), a także wzrost stężenia DHEA-S w ślinie u pracowników przy braku istotnych zmian kortyzolu.",
+   "titlePl": "Kliniczne zastosowania olejku z drewna cedrowego u ludzi: przegląd systematyczny",
+   "takeaway": "Autorzy uznali wyniki za wstępne i sugerujące kierunek dalszych badań, a nie dowód skuteczności, ponieważ opierają się na trzech małych, zróżnicowanych badaniach. W praktyce nie należy obiecywać klientom efektów zdrowotnych, a informacje o działaniu uspokajającym przedstawiać jako ograniczone dowody."
+  },
+  {
+   "id": "pm:43217874",
+   "source": "pubmed",
+   "title": "Encapsulation of Litsea cubeba essential oil in chitosan-gum arabic nanoparticles: Formulation, characterization, and preservative effects on postharvest pepper (Capsicum annuum L.)",
+   "journal": "Food Chem",
+   "date": "2026-12-16",
+   "authors": "Zhang L, Zhang Z, Chen Y i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217874/",
+   "topic": "eo",
+   "addedAt": "2026-12-21",
+   "summaryPl": "Badanie dotyczyło olejku z Litsea cubeba, który ma silne właściwości przeciwdrobnoustrojowe, ale jest intensywny zapachowo, niestabilny i lotny, co utrudnia jego użycie do konserwacji żywności. Olejek zamknięto w nanocząstkach z chitozanu i gumy arabskiej, a następnie sprawdzono ich właściwości i wpływ na paprykę przechowywaną przez 25 dni. Preparat ograniczył oddychanie, utratę masy i gnicie owoców oraz lepiej zachował witaminę C i chlorofil, a także wykazał silniejsze hamowanie grzyba Colletotrichum nigrum niż sam olejek. Wydajność enkapsulacji wyniosła 71,56%, a uwalnianie olejku było wolniejsze niż w przypadku wolnego olejku.",
+   "titlePl": "Enkapsulacja olejku Litsea cubeba w nanocząstkach chitozan-guma arabska: tworzenie, charakterystyka i działanie konserwujące wobec pozbieranej papryki (Capsicum annuum L.)",
+   "takeaway": "Badanie zostało wykonane na owocach papryki w warunkach laboratoryjnych i przechowalniczych, a nie u ludzi, więc nie przenosi się bezpośrednio na stosowanie aromaterapeutyczne ani wpływ na zdrowie. Wnioski dotyczą konserwacji żywności, dlatego w praktyce doradczej nie należy ich przekładać na zastosowania wewnętrzne ani zdrowotne."
+  },
+  {
+   "id": "pm:43217468",
+   "source": "pubmed",
+   "title": "Association of Compound Essential Oil Acupoint Massage with Ambulatory Blood Pressure and Emotional Scores in Older Adults with Primary Hypertension Complicated by Anxiety and Depressive Symptoms: A Prospective Observational Study",
+   "journal": "Clin Interv Aging",
+   "date": "2026-12-15",
+   "authors": "Wang Y, Wen X, Tu L i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43217468/",
+   "topic": "eo",
+   "addedAt": "2026-12-21",
+   "summaryPl": "Badanie obserwowało osoby starsze z nadciśnieniem pierwotnym i objawami lęku lub depresji, u których masaż akupunkturowy z mieszanką olejków eterycznych był częścią zwykłej opieki, a nie przydziału według protokołu. Do badania włączono 100 pacjentów, podzielonych na grupę z masażem (50 osób) i grupę porównawczą (50 osób), a wyniki oceniano po 12 tygodniach. W grupie z masażem średnie skorygowane ciśnienie skurczowe w ciągu doby było niższe o 5,71 mmHg, a wyniki skal lęku (GAD-7) i depresji (PHQ-9) były niższe odpowiednio o 1,42 i 1,30 punktu. Zdarzenia niepożądane wystąpiły u 10 z 50 osób z masażem i u 5 z 50 osób w grupie porównawczej, a poważnych zdarzeń nie odnotowano.",
+   "titlePl": "Związek masażu akupunkturowego z mieszanką olejków eterycznych z ambulatoryjnym ciśnieniem krwi i wynikami emocjonalnymi u osób starszych z pierwotnym nadciśnieniem tętniczym, z objawami lęku i depresji: prospektywne badanie obserwacyjne",
+   "takeaway": "Ze względu na to, że pacjenci sami wybierali masaż, a badanie nie było randomizowane, wyniki mogą być zniekształcone przez inne czynniki i oczekiwania uczestników, więc nie dowodzą skuteczności ani związku przyczynowego. Nadciśnienie wymaga opieki lekarskiej, dlatego masażu z olejkami nie należy traktować jako zamiennika leczenia ani podstawy do zmiany zaleceń lekarza."
+  },
   {
    "id": "pm:43213603",
    "source": "pubmed",
