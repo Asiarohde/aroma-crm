@@ -1,6 +1,89 @@
 {
- "updatedAt": "2026-12-22T12:26:36.865Z",
+ "updatedAt": "2026-12-23T12:00:28.691Z",
  "items": [
+  {
+   "id": "pm:43228212",
+   "source": "pubmed",
+   "title": "Beyond Tea tree: Comparative chemical diversity, biological activities, and future prospects of essential oils from selected Melaleuca species",
+   "journal": "Fitoterapia",
+   "date": "2026-12-22",
+   "authors": "Govindarajan P, Punitha SC, Sujatha K i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228212/",
+   "topic": "eo",
+   "addedAt": "2026-12-23",
+   "summaryPl": "Przegląd porównuje skład chemiczny, chemotypy i działania biologiczne olejków eterycznych z trzech gatunków Melaleuca: M. armillaris, M. leucadendra i M. quinquenervia. Autorzy zestawili dostępne dane, uwzględniając też rozmieszczenie geograficzne i wizualizację typu mapy cieplnej. Wykazano duże różnice w składzie olejków między gatunkami; M. leucadendra jest najbardziej zróżnicowany chemicznie. Olejki wykazywały szeroki zakres działań w badaniach, ale większość dowodów opiera się na korelacjach między składem a aktywnością, a niewiele badań wyjaśniło mechanizmy.",
+   "titlePl": "Poza tea tree: porównawcza różnorodność chemiczna, działania biologiczne i perspektywy olejków eterycznych z wybranych gatunków Melaleuca",
+   "takeaway": "Skład olejku zależy od gatunku, chemotypu i pochodzenia, więc wyników z jednego olejku nie należy przenosić na inne. Działania biologiczne opisano głównie w badaniach laboratoryjnych, a nie u ludzi, dlatego nie należy ich traktować jako potwierdzonych efektów w praktyce."
+  },
+  {
+   "id": "pm:43228592",
+   "source": "pubmed",
+   "title": "Essential oil-encapsulated lipid nanoemulsions for effective biocontrol of Botrytis cinerea ",
+   "journal": "J Microencapsul",
+   "date": "2026-12-22",
+   "authors": "Tran TN, Vu NB, Trinh NA i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228592/",
+   "topic": "eo",
+   "addedAt": "2026-12-23",
+   "summaryPl": "Badanie dotyczyło skuteczności dziewięciu olejków eterycznych zamkniętych w nanoemulsjach lipidowych wobec Botrytis cinerea, grzyba powodującego szarą pleśń na truskawkach. Nanoemulsje przygotowano metodą homogenizacji i sonikacji, a skuteczność testowano najpierw in vitro, a następnie w warunkach szklarniowych na roślinach. Najsilniej hamowała wzrost grzyba kombinacja nanoemulsji z olejkiem czosnkowym i cynamonowym. W szklarni przy rozcieńczeniu 800-krotnym zapobiegała chorobie w około 80%, a w leczeniu osiągnęła około 62% po siedmiu dniach.",
+   "titlePl": "Nanoemulsje lipidowe z zamkniętymi olejkami eterycznymi do skutecznej biokontroli Botrytis cinerea",
+   "takeaway": "Badanie dotyczy ochrony roślin przed chorobą grzybową w szklarni, a nie zastosowań u ludzi, więc nie należy go przenosić na zdrowie czy pielęgnację. Wyniki pochodzą z warunków szklarniowych i testów laboratoryjnych, a nie z uprawy polowej, co jest ważnym ograniczeniem."
+  },
+  {
+   "id": "pm:43228213",
+   "source": "pubmed",
+   "title": "Comparative evaluation of the cytotoxic, Antimigratory, and apoptosis-related effects of Stachys cataonica R.Bhattacharjee & hub.-Mor. And Stachys lavandulifolia Vahl essential oils in SH-SY5Y neuroblastoma and L929 fibroblast cells",
+   "journal": "Fitoterapia",
+   "date": "2026-12-22",
+   "authors": "Yüce H, Özgen R, Özek DA i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43228213/",
+   "topic": "eo",
+   "addedAt": "2026-12-23",
+   "summaryPl": "Badanie porównywało skład i działanie dwóch olejków eterycznych z gatunków Stachys na liniach komórkowych: neuroblastoma SH-SY5Y oraz fibroblasty L929. Olejki pozyskano przez hydrodestylację, skład oznaczono metodą GC-MS, a efekty oceniano testami cytotoksyczności, migracji komórek, cyklu komórkowego, apoptozy i ekspresji białek. Olejek S. cataonica silniej ograniczał żywotność i migrację komórek SH-SY5Y, natomiast S. lavandulifolia silniej wpływał na cykl komórkowy i apoptozę. W komórkach L929 nie stwierdzono istotnych zmian. Autorzy wskazali, że potrzebne są dalsze badania mechanistyczne, na zwierzętach i farmakokinetyczne.",
+   "titlePl": "Porównawcza ocena działania cytotoksycznego, hamującego migrację i związanego z apoptozą olejków eterycznych Stachys cataonica R.Bhattacharjee & hub.-Mor. i Stachys lavandulifolia Vahl w komórkach neuroblastoma SH-SY5Y i fibroblastach L929",
+   "takeaway": "Badanie wykonano wyłącznie na hodowlach komórkowych, bez badań na zwierzętach czy u ludzi, więc nie daje podstaw do stosowania tych olejków. Cytotoksyczność, czyli zdolność do uszkadzania komórek, nie jest korzystnym efektem w praktyce aromaterapeutycznej i nie należy jej przedstawiać jako zalety."
+  },
+  {
+   "id": "pm:43227176",
+   "source": "pubmed",
+   "title": "The chemical composition of the Sicilian essential oil of Phlomis herba-venti L. subsp. herba-venti ",
+   "journal": "Nat Prod Res",
+   "date": "2026-12-22",
+   "authors": "Ilardi V, Titone GM, Fontana G i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43227176/",
+   "topic": "eo",
+   "addedAt": "2026-12-23"
+  },
+  {
+   "id": "pm:43226987",
+   "source": "pubmed",
+   "title": "Chronobiotic potential of Melissa officinalis and Citrus reticulata in preserving pituitary receptor expression following prolonged sleep restriction",
+   "journal": "Chronobiol Int",
+   "date": "2026-12-22",
+   "authors": "Tasan Ş, Ozmen Ö, Gumral N",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43226987/",
+   "topic": "eo",
+   "addedAt": "2026-12-23"
+  },
+  {
+   "id": "pm:43219914",
+   "source": "pubmed",
+   "title": "Microwave-Assisted Hydrodistillation and Cryogenic Grinding of Algerian Cyperus rotundus L.: Effects on Essential Oil Yield, Chemical Composition, and Antimicrobial and Cytotoxic Activities",
+   "journal": "Chem Biodivers",
+   "date": "2026-12",
+   "authors": "Belabbes C, Benkaci-Ali F, Laoufi NA i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43219914/",
+   "topic": "eo",
+   "addedAt": "2026-12-23"
+  },
   {
    "id": "pm:43224893",
    "source": "pubmed",
