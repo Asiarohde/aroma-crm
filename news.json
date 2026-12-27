@@ -1,6 +1,32 @@
 {
- "updatedAt": "2026-12-26T11:27:34.598Z",
+ "updatedAt": "2026-12-27T11:36:58.385Z",
  "items": [
+  {
+   "id": "ia:olejki-do-kapieli-jak-stosowac",
+   "source": "instytut",
+   "title": "Pięć kropli i rany na skórze?! Błąd, który psuje pachnącą kąpiel",
+   "link": "https://www.instytutaroma.pl/olejki-do-kapieli-jak-stosowac/",
+   "date": "2026-12-27",
+   "addedAt": "2026-12-27",
+   "summaryPl": "Tekst to zapowiedź artykułu o stosowaniu olejków eterycznych w kąpieli. Ostrzega, że olejek wkroplony bezpośrednio do wanny unosi się na wodzie i trafia na skórę w nierozcieńczonej postaci. Zapowiada wskazówki dotyczące tego, ile kropli wystarczy i z czym olejek należy najpierw wymieszać. Streszczenie nie opisuje żadnego badania, metody ani wyników.",
+   "titlePl": "Pięć kropli i rany na skórze?! Błąd, który psuje pachnącą kąpiel",
+   "takeaway": "Olejku eterycznego nie należy dodawać do wody bez wcześniejszego wymieszania z odpowiednim nośnikiem, a dokładną ilość warto sprawdzić w pełnym artykule. Źródłem jest tekst popularyzatorski, a nie badanie naukowe, więc traktuj go jako ogólną wskazówkę bezpieczeństwa."
+  },
+  {
+   "id": "pm:43242977",
+   "source": "pubmed",
+   "title": "Targeting of SIRT1 by 1,8-cineole promotes FOXO1 deacetylation to ameliorate diabetic cardiomyopathy through activating mitophagy",
+   "journal": "Phytomedicine",
+   "date": "2026-12-22",
+   "authors": "Liao J, Shi S, Wang Y i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43242977/",
+   "topic": "eo",
+   "addedAt": "2026-12-27",
+   "summaryPl": "Badanie dotyczyło 1,8-cyneolu, naturalnego składnika olejku eterycznego z owoców Alpinia zerumbet, i jego wpływu na kardiomiopatię cukrzycową, czyli uszkodzenie serca u osób z cukrzycą. Badacze korzystali z hodowanych komórek serca oraz z modelu na myszach, a także z analiz bioinformatycznych, symulacji komputerowych i testów wiązania białek. Według streszczenia związek wiązał się bezpośrednio z białkiem SIRT1, zwiększał jego trwałość i w efekcie aktywował mitofagię. Autorzy piszą o możliwym znaczeniu terapeutycznym, ale są to wyniki z badań laboratoryjnych i na zwierzętach.",
+   "titlePl": "Celowane działanie 1,8-cyneolu na SIRT1 wspiera deacetylację FOXO1 i łagodzi kardiomiopatię cukrzycową poprzez aktywację mitofagii",
+   "takeaway": "To badanie zostało wykonane na komórkach i myszach, dlatego jego wyników nie można przenosić na człowieka ani traktować jako dowodu na działanie olejku w praktyce. Nie przedstawiaj tego składnika klientom jako środka wspomagającego leczenie serca lub cukrzycy."
+  },
   {
    "id": "ia:olejki-do-dyfuzora-czy-uczulaja",
    "source": "instytut",
