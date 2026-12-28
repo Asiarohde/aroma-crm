@@ -1,6 +1,47 @@
 {
- "updatedAt": "2026-12-27T11:36:58.385Z",
+ "updatedAt": "2026-12-28T13:56:08.212Z",
  "items": [
+  {
+   "id": "ia:olejek-jodlowy-choinka-zamiast-dyfuzora",
+   "source": "instytut",
+   "title": "Choinka zamiast dyfuzora?! Działa, ale najpierw spójrz na lampki",
+   "link": "https://www.instytutaroma.pl/olejek-jodlowy-choinka-zamiast-dyfuzora/",
+   "date": "2026-12-28",
+   "addedAt": "2026-12-28",
+   "summaryPl": "Artykuł opisuje pomysł, by zapachowo ozdobić choinkę, kapiąc kilka kropli olejku na filcową ozdobę. Autor wskazuje, że lampki i stary olejek mogą zepsuć ten efekt. Tekst pokazuje, dlaczego tak się dzieje i jak zrobić to dobrze.",
+   "titlePl": "Choinka zamiast dyfuzora?! Działa, ale najpierw spójrz na lampki",
+   "takeaway": "To praktyczna porada, a nie wynik badania, więc traktuj ją jako wskazówkę do sprawdzenia w domu. Przed użyciem olejku zwróć uwagę na lampki i świeżość olejku, o których pisze streszczenie."
+  },
+  {
+   "id": "pm:43243712",
+   "source": "pubmed",
+   "title": "Strong antimicrobial activity of Salvia blancoana essential oils in vitro and in a murine infection model against multidrug-resistant Streptococcus suis",
+   "journal": "Phytomedicine",
+   "date": "2026-12-21",
+   "authors": "Jurado P, Gimeno-Tolosana J, Martinez S i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43243712/",
+   "topic": "eo",
+   "addedAt": "2026-12-28",
+   "summaryPl": "Badanie sprawdzało, czy olejki eteryczne z sześciu roślin aromatycznych mogą hamować bakterie Streptococcus suis, które są groźne dla świń i mają szczepy oporne na antybiotyki. Autorzy testowali olejki na 43 szczepach klinicznych w laboratorium, badając m.in. najmniejsze stężenie hamujące i zdolność do usuwania biofilmu, a następnie podawali olejek Salvia blancoana doustnie myszom zakażonym tą bakterią. Olejek Salvia blancoana wykazał silne działanie bakteriobójcze w laboratorium oraz zmniejszył liczbę bakterii w narządach wewnętrznych myszy. Olejki z Thymus zygis i Satureja montana nie wykazały takiego efektu w modelu na myszach.",
+   "titlePl": "Silne działanie przeciwbakteryjne olejków eterycznych Salvia blancoana in vitro i w modelu zakażenia u myszy wobec wielolekoopornego Streptococcus suis",
+   "takeaway": "To badanie laboratoryjne i na myszach, a nie na ludziach ani zwierzętach hodowlanych, więc jego wyniki nie przenoszą się bezpośrednio na praktykę. Nie należy na tej podstawie stosować olejków jako leczenia zakażeń, zwłaszcza że badanie dotyczyło bakterii u świń i modelu zwierzęcego."
+  },
+  {
+   "id": "pm:43244615",
+   "source": "pubmed",
+   "title": "In vitro pediculocidal activity of combined Annona muricata and Illicium verum extracts against Pediculus humanus capitis",
+   "journal": "Trop Biomed",
+   "date": "2026-12-01",
+   "authors": "Rabbaanee MA, Darlan DM, Samosir FAHH i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43244615/",
+   "topic": "eo",
+   "addedAt": "2026-12-28",
+   "summaryPl": "Badanie dotyczyło skuteczności połączenia ekstraktu z liści Annona muricata i ekstraktu Illicium verum wobec wszy głowowej, czyli Pediculus humanus capitis. Autorzy umieścili 150 żywych wszy w pięciu grupach, testując trzy proporcje mieszanki oraz dwie grupy kontrolne: permetrynę 1% i wodę destylowaną. Po 180 minutach najlepsza mieszanka (30:70) spowodowała śmiertelność 56,67%, a permetryna 83,33%. Do 1080 minut wszystkie grupy z ekstraktami osiągnęły 100% śmiertelności.",
+   "titlePl": "Działanie pediculocydowe in vitro połączonych ekstraktów Annona muricata i Illicium verum wobec Pediculus humanus capitis",
+   "takeaway": "To badanie in vitro, czyli wykonane poza organizmem człowieka, więc nie wiadomo, jak mieszanka działa we włosach. Na tej podstawie nie należy traktować tego połączenia jako sposobu leczenia wszawicy; w takiej sytuacji warto skonsultować się z lekarzem lub farmaceutą."
+  },
   {
    "id": "ia:olejki-do-kapieli-jak-stosowac",
    "source": "instytut",
