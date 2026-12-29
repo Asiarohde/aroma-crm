@@ -1,6 +1,113 @@
 {
- "updatedAt": "2026-12-28T13:56:08.212Z",
+ "updatedAt": "2026-12-29T13:19:47.202Z",
  "items": [
+  {
+   "id": "ia:strach-przed-dentysta-olejek-lawendowy",
+   "source": "instytut",
+   "title": "Ósemka do wyrwania, lawenda pod nosem?! Zobacz, co zdradziła ślina",
+   "link": "https://www.instytutaroma.pl/strach-przed-dentysta-olejek-lawendowy/",
+   "date": "2026-12-29",
+   "addedAt": "2026-12-29",
+   "summaryPl": "Artykuł dotyczy użycia plastra z lawendą przed usunięciem ósemki oraz testu śliny wykonanego w nowym badaniu. Z podanego streszczenia nie wynika, jak dokładnie przeprowadzono badanie ani jakie były jego wyniki. Tekst zachęca do zapoznania się z wynikami i do rozsądnego podejścia do zabierania olejku lawendowego do dentysty.",
+   "titlePl": "Ósemka do wyrwania, lawenda pod nosem?! Zobacz, co zdradziła ślina",
+   "takeaway": "Na podstawie tego streszczenia nie da się ocenić skuteczności ani bezpieczeństwa lawendy w gabinecie dentystycznym, dlatego przed jej użyciem warto zapytać dentystę i nie opierać się wyłącznie na tym tekście. Brak informacji o metodzie i wynikach to poważne ograniczenie, które trzeba uwzględnić przy ocenie tej wiedzy."
+  },
+  {
+   "id": "pm:43250005",
+   "source": "pubmed",
+   "title": "Essential oils of Cymbopogon citratus, Lavandula dentata, and Salvia rosmarinus as eco-friendly alternatives to synthetic acaricides against Tetranychus urticae",
+   "journal": "PLoS One",
+   "date": "2026-12-28",
+   "authors": "Chafiki S, Oukarroum A, Qessaoui R i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43250005/",
+   "topic": "eo",
+   "addedAt": "2026-12-29",
+   "summaryPl": "Badanie dotyczyło działania olejków eterycznych z liści Salvia rosmarinus, Lavandula dentata i Cymbopogon citratus na przędziorka chmielka (Tetranychus urticae), szkodnika roślin. Olejki pozyskano metodą hydrodestylacji, a skuteczność oceniano w testach laboratoryjnych (zanurzanie liści) oraz w warunkach szklarniowych na pomidorach. Wynikiem było wyraźne zamieranie szkodników zależne od dawki, przy czym olejek z Cymbopogon citratus był najsilniej działający; w szklarni zmniejszał on nasilenie i częstość występowania przędziorka. Żaden z badanych olejków nie spowodował istotnych uszkodzeń roślin.",
+   "titlePl": "Olejki eteryczne z Cymbopogon citratus, Lavandula dentata i Salvia rosmarinus jako przyjazne dla środowiska alternatywy dla syntetycznych akaracydów przeciw Tetranychus urticae",
+   "takeaway": "To badanie laboratoryjne i szklarniowe, dotyczące roślin i szkodników, a nie zastosowania u ludzi; wyniki nie przekładają się automatycznie na uprawy polowe ani na bezpieczeństwo olejków przy skórze czy wdychaniu. Nie należy na tej podstawie zalecać olejków jako środka ochrony roślin."
+  },
+  {
+   "id": "pm:43249129",
+   "source": "pubmed",
+   "title": "Green in situ grown AgNP-decorated nanocellulose stabilized cinnamon essential oil Pickering emulsions for active packaging films with long-lasting antibacterial activity and shrimp preservation",
+   "journal": "Food Chem X",
+   "date": "2026-12-15",
+   "authors": "Zhou Z, Li J, Guan Q i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43249129/",
+   "topic": "eo",
+   "addedAt": "2026-12-29",
+   "summaryPl": "Naukowcy wytworzyli zieloną metodą, pod działaniem promieniowania UV, nanocząstki srebra osadzone na nanowłóknach celulozy, a następnie użyli ich do stabilizacji emulsji z olejkiem cynamonowym. Wybraną emulsję wprowadzono do matrycy z celulozy, tworząc aktywne folie, które testowano pod kątem działania przeciwutleniającego, przeciwbakteryjnego oraz wpływu na świeżość krewetek. Folie wykazywały dobrą aktywność przeciwutleniającą i przeciwbakteryjną, która po 120 dniach przechowywania zmniejszyła się, ale pozostała wysoka. Folia wydłużyła trwałość świeżych krewetek o 2 dni.",
+   "titlePl": "Zielone, in situ tworzone nanocząstki srebra na nanocelulozie stabilizujące emulsje Pickeringa z olejkiem cynamonowym do aktywnych folii opakowaniowych o długotrwałym działaniu antybakteryjnym i konserwacji krewetek",
+   "takeaway": "Badanie dotyczy materiałów opakowaniowych i jednego rodzaju żywności, a nie bezpośredniego działania olejku cynamonowego na organizm człowieka. Wyniki nie uprawniają do stosowania tego typu olejku jako środka przeciwbakteryjnego ani do wniosków dotyczących zdrowia."
+  },
+  {
+   "id": "pm:43249393",
+   "source": "pubmed",
+   "title": "Residue levels, dissipation, processing factors and risk assessment of pesticides in citrus from field to table",
+   "journal": "Food Chem X",
+   "date": "2026-12-12",
+   "authors": "Li K, Zhang Z, Chen W i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43249393/",
+   "topic": "eo",
+   "addedAt": "2026-12-29",
+   "summaryPl": "Badanie dotyczyło dwóch pestycydów, tiametoksamu i lufenuronu, w cytrusach: tego, jak szybko się rozkładają na polu oraz jak zmieniają ich ilość mycie, obieranie, wyciskanie soku, pozyskiwanie olejku eterycznego i produkcja cukierków z skórki. Metodą badań polowych wyznaczono czas połowicznego rozpadu obu substancji, a następnie oceniono wpływ kolejnych procesów na pozostałości. Większość procesów zmniejszała ilość pozostałości, najwyraźniej obieranie i pozyskiwanie olejku, natomiast produkcja cukierków z skórki powodowała ich wyraźne wzbogacenie. Oszacowane wskaźniki ryzyka były poniżej 100% przy przyjętych w ocenie założeniach.",
+   "titlePl": "Poziomy pozostałości, zanikanie, czynniki przetwarzania i ocena ryzyka pestycydów w cytrusach od pola do stołu",
+   "takeaway": "Ocena ryzyka opiera się na przyjętych założeniach i dotyczy tylko dwóch substancji, więc nie stanowi gwarancji bezpieczeństwa wszystkich produktów cytrusowych. Przy wyborze olejków cytrusowych warto zwracać uwagę na pochodzenie i kontrolę pozostałości, pamiętając, że badanie nie oceniało konkretnych olejków dostępnych na rynku."
+  },
+  {
+   "id": "pm:43246186",
+   "source": "pubmed",
+   "title": "A comparison of the efficacy of essential oil interventions on sleep quality in cancer patients: a systematic review and network meta-analysis of randomized controlled trials",
+   "journal": "Front Public Health",
+   "date": "2026-12-11",
+   "authors": "Dai S, He X, Li Q i in.",
+   "types": [
+    "przegląd systematyczny"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43246186/",
+   "topic": "aroma",
+   "addedAt": "2026-12-29",
+   "summaryPl": "Autorzy porównali, jak różne olejki eteryczne i mieszanki na ich bazie wpływają na jakość snu u pacjentów z nowotworem, ponieważ wyniki dotychczasowych badań były niespójne. Wykonano przegląd systematyczny i sieciową metaanalizę 10 badań z randomizacją, w których łącznie uczestniczyło 852 osoby, a do analizy włączono 768. Najwyższą wartość oszacowania miała róża damasceńska, ale opierała się ona na jednym małym badaniu. Lawenda wykazała istotną poprawę jakości snu, natomiast pewność dowodów dla wszystkich porównań była bardzo niska.",
+   "titlePl": "Porównanie skuteczności interwencji z olejkami eterycznymi na jakość snu u pacjentów onkologicznych: przegląd systematyczny i sieciowa metaanaliza badań randomizowanych",
+   "takeaway": "Wyniki dotyczące lawendy warto traktować jako wstępną wskazówkę, a nie dowód wyższości jednego olejku nad innymi. Ze względu na bardzo niską pewność dowodów i małą liczbę badań, ranking olejków ma charakter poglądowy."
+  },
+  {
+   "id": "pm:43248340",
+   "source": "pubmed",
+   "title": "Bioactive phytochemicals targeting microbial superbugs: a systematic review and descriptive quantitative synthesis of discovery pathways, functional mechanisms, and translational prospects under sustainable frameworks",
+   "journal": "Front Mol Biosci",
+   "date": "2026-12-11",
+   "authors": "Bayode M, Chimezie J, Akinjiyan MO i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43248340/",
+   "topic": "eo",
+   "addedAt": "2026-12-29",
+   "summaryPl": "Przegląd dotyczył roślinnych związków, które mogą hamować drobnoustroje odporne na antybiotyki, oraz tego, które klasy związków wykazują najbardziej spójne działanie. Autorzy przeszukali kilka baz danych, a do syntezy opisowej włączyli 67 badań, w których mierzono m.in. najmniejsze stężenie hamujące (MIC). Najczęściej powiązane z aktywnością były flawonoidy, fenole roślinne, terpenoidy i olejki eteryczne oraz wybrane alkaloidy. Mediana zanotowanych wartości MIC wyniosła około 253 μg/ml, przy czym bakterie Gram-ujemne były hamowane dopiero przy wyższych stężeniach niż Gram-dodatnie.",
+   "titlePl": "Bioaktywne fitochemikalia działające na drobnoustroje wielolekooporne: przegląd systematyczny i opisowa synteza ilościowa dróg odkrywania, mechanizmów działania i perspektyw translacyjnych w ramach zrównoważonych podejść",
+   "takeaway": "To przegląd badań laboratoryjnych, prowadzonych na drobnoustrojach poza organizmem człowieka, więc nie przekłada się bezpośrednio na stosowanie olejków u ludzi. Podane stężenia i wnioski dotyczą wyłącznie warunków doświadczalnych, a wstęp streszczenia nie opisuje jeszcze skuteczności terapeutycznej."
+  },
+  {
+   "id": "pm:43246941",
+   "source": "pubmed",
+   "title": "Adjunctive vetiver essential oil inhalation during language therapy in children with ADHD: a randomized controlled trial",
+   "journal": "Front Psychiatry",
+   "date": "2026-12-11",
+   "authors": "Kiatisakulkate P, Phisitsettakorn D, Pumpho A i in.",
+   "types": [
+    "badanie kliniczne"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43246941/",
+   "topic": "aroma",
+   "addedAt": "2026-12-29",
+   "summaryPl": "Badanie sprawdzało, czy wdychanie olejku wetiwerowego podczas ćwiczeń logopedycznych wpływa na mowę, uwagę i zachowanie u dzieci z ADHD w wieku 6–13 lat. Do badania z oceną prowadzoną w ślepej próbie przez oceniającego włączono 20 dzieci, które losowo podzielono na dwie grupy po 10 osób: z wdychaniem olejku lub z dyfuzją samej wody. Wszystkie otrzymały osiem 30-minutowych sesji w ciągu 4 tygodni. Grupa z olejkiem wykazała większą poprawę w niektórych testach językowych, w uwadze oraz w wynikach skali zachowania SNAP-IV, a autorzy ocenili te efekty jako krótkoterminowe.",
+   "titlePl": "Wspomagające wdychanie olejku wetiwerowego podczas terapii logopedycznej u dzieci z ADHD: badanie randomizowane z grupą kontrolną",
+   "takeaway": "Badanie objęło bardzo małą grupę dzieci i trwało krótko, dlatego jego wyniki mają istotne ograniczenia. Autorzy sami podkreślają potrzebę większych badań dotyczących skuteczności i bezpieczeństwa, a olejek nie powinien zastępować leczenia ani terapii zalecanych przez specjalistów."
+  },
   {
    "id": "ia:olejek-jodlowy-choinka-zamiast-dyfuzora",
    "source": "instytut",
