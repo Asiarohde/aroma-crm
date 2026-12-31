@@ -1,6 +1,104 @@
 {
- "updatedAt": "2026-12-30T12:34:55.668Z",
+ "updatedAt": "2026-12-31T12:53:34.655Z",
  "items": [
+  {
+   "id": "pm:43259550",
+   "source": "pubmed",
+   "title": "Ehrlich's Model in Preclinical Studies to Evaluate the Antitumor Activity of Plants",
+   "journal": "Chem Biodivers",
+   "date": "2027-01",
+   "authors": "da Costa JS, Figueiredo PLB, da Silva JKR",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43259550/",
+   "topic": "eo",
+   "addedAt": "2026-12-31",
+   "summaryPl": "Przegląd podsumowywał niedawne badania nad ekstraktami roślinnymi i olejkami eterycznymi w modelu raka Ehrlicha, czyli przeszczepialnego nowotworu nabłonkowego używanego w badaniach przedklinicznych. Autorzy przeszukali bazy PubMed, ScienceDirect i Scopus i uwzględnili 71 badań z lat 2021–2025, dotyczących 72 gatunków roślin z 45 rodzin botanicznych. Badania te raportowały m.in. zmniejszenie wzrostu guza, wpływ na stres oksydacyjny, odpowiedź zapalną i immunologiczną oraz aktywację apoptozy. Więcej badań dotyczyło ekstraktów niż olejków.",
+   "titlePl": "Model Ehrlicha w badaniach przedklinicznych oceniających działanie przeciwnowotworowe roślin",
+   "takeaway": "To badania przedkliniczne, a nie kliniczne, więc wyniki nie przesądzają o działaniu u ludzi i nie mogą być podstawą do jakichkolwiek zaleceń dla klientów. Aromaterapeutka powinna traktować je wyłącznie jako informację o kierunkach badań naukowych, a nie jako dowód skuteczności olejków."
+  },
+  {
+   "id": "pm:43257705",
+   "source": "pubmed",
+   "title": "Exploring the Phytochemical Diversity and Biological Activities of Tridax procumbens Linn.: A Systematic and Comprehensive Review",
+   "journal": "Chem Biodivers",
+   "date": "2027-01",
+   "authors": "Raj K, Anand A, Kumari N i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257705/",
+   "topic": "eo",
+   "addedAt": "2026-12-31",
+   "summaryPl": "Systematyczny przegląd, przeprowadzony zgodnie z wytycznymi PRISMA, zebrał dane o składzie chemicznym i działaniu rośliny Tridax procumbens, znanej też jako coatbuttons. Roślina zawiera wiele związków bioaktywnych, w tym flawonoidy, terpenoidy, glikozydy, alkaloidy, kwasy tłuszczowe i olejki eteryczne. Badania przedkliniczne wykazały w różnych modelach działanie przeciwbakteryjne, przeciwutleniające, przeciwzapalne i inne, a autorzy podkreślili, że brak standaryzacji pozostaje dużym wyzwaniem.",
+   "titlePl": "Różnorodność fitochemiczna i aktywność biologiczna Tridax procumbens Linn.: systematyczny i kompleksowy przegląd",
+   "takeaway": "Przegląd opiera się głównie na badaniach przedklinicznych, więc działanie zdrowotne rośliny nie jest potwierdzone u ludzi. Olejki eteryczne stanowią tylko jeden z wielu składników tej rośliny, dlatego jej wyników nie należy przenosić na konkretny olejek bez wiedzy o jego składzie."
+  },
+  {
+   "id": "pm:43259016",
+   "source": "pubmed",
+   "title": "Changes in Pressure-Pain Threshold After Inhalation of Essential Oils: A Pilot Study",
+   "journal": "Pain Manag Nurs",
+   "date": "2026-12-30",
+   "authors": "Langley-Brady DL, Felonta S, Patel J i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43259016/",
+   "topic": "aroma",
+   "addedAt": "2026-12-31",
+   "summaryPl": "Badanie pilotażowe sprawdzało, czy wdychanie olejków eterycznych zmienia próg bólu uciskowego, mierzony algometrem. Uczestnikami było 10 zdrowych dorosłych, którzy wdychali przez 10 minut 0,25 ml olejku z Copaifera officinalis (kopaiba), Eucalyptus globulus (eukaliptus) lub Mentha x piperita (mięta pieprzowa), a także Cedrus atlantica (cedr atlaski) i kontrolę w postaci Simmondsia chinensis (jojoba). Istotne zmiany progu bólu wystąpiły dla kopaiby, eukaliptusa i mięty, natomiast dla cedru i jojoby nie. Nie odnotowano działań niepożądanych, a powtarzalność pomiarów była wysoka.",
+   "titlePl": "Zmiany progu bólu uciskowego po wdychaniu olejków eterycznych: badanie pilotażowe",
+   "takeaway": "Wynik dotyczy bardzo małej grupy zdrowych osób w projekcie jednogrupowym, dlatego autorzy zaznaczają, że nie można go uogólniać. Nie jest to podstawa do stosowania olejków w łagodzeniu bólu u klientów, a ewentualne dalsze działania wymagają większych i lepiej zaplanowanych badań."
+  },
+  {
+   "id": "pm:43258835",
+   "source": "pubmed",
+   "title": "Essential oils as antimelanoma agents: Which constituents and mechanisms support topical and adjuvant use? A critical review of a decade of preclinical evidence",
+   "journal": "Fitoterapia",
+   "date": "2026-12-30",
+   "authors": "Martins PE, Pierre MBR",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258835/",
+   "topic": "eo",
+   "addedAt": "2026-12-31",
+   "summaryPl": "Przegląd krytycznie ocenił 36 badań eksperymentalnych (in vitro i in vivo) z lat 2016-2026 dotyczących olejków eterycznych w czerniaku skóry. Olejki z różnych roślin zmniejszały przeżywalność ludzkich i mysich linii komórek czerniaka, często oszczędzając prawidłowe komórki skóry. Najczęściej opisywanym mechanizmem była apoptoza, czyli zaprogramowana śmierć komórek, a działanie wiązało się z utratą równowagi w mitochondriach i wpływem na szlaki sygnałowe komórek. Autorzy uznali olejki za obiecujący punkt wyjścia do badań, zastrzegając jednak, że wymagają one standaryzacji składu, pogłębienia badań mechanizmów oraz walidacji w badaniach na zwierzętach i u ludzi.",
+   "titlePl": "Olejki eteryczne jako środki przeciw czerniakowi: jakie składniki i mechanizmy uzasadniają stosowanie miejscowe i wspomagające? Krytyczny przegląd dziesięciu lat badań przedklinicznych",
+   "takeaway": "Wyniki pochodzą z hodowli komórkowych i badań na zwierzętach, więc nie potwierdzają skuteczności u ludzi. Olejki eteryczne nie są zatwierdzonym sposobem leczenia czerniaka i nie zastępują zaleceń lekarza prowadzącego."
+  },
+  {
+   "id": "pm:43256060",
+   "source": "pubmed",
+   "title": "Effects of aromatherapy on the occupational health of nurses: a narrative review",
+   "journal": "Front Public Health",
+   "date": "2026-12-15",
+   "authors": "Zhang Z, Chen J, Wang L i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43256060/",
+   "topic": "aroma",
+   "addedAt": "2026-12-31",
+   "summaryPl": "Przegląd dotyczył tego, czy aromaterapia może poprawiać zdrowie zawodowe pielęgniarek, które często odczuwają stres, wypalenie, zmęczenie i zaburzenia snu. Autorzy przeanalizowali 22 badania interwencyjne z lat 2001–2025, pochodzące z sześciu baz danych. Najczęściej testowano wdychanie lawendy, róży damasceńskiej, bergamotki i mieszanek cytrusowych oraz stosowanie na skórę preparatów z cytryny. Większość badań wykazała poprawę samoocenianego stresu, lęku, zmęczenia i jakości snu w obrębie grup, ale różnice między grupami wystąpiły w mniej niż połowie badań, a obiektywne wyniki fizjologiczne były niespójne.",
+   "titlePl": "Wpływ aromaterapii na zdrowie zawodowe pielęgniarek: przegląd narracyjny",
+   "takeaway": "Dowody są ograniczone: poprawa dotyczyła głównie samooceny, a efekty wydawały się słabsze w oddziałach o dużym obciążeniu, takich jak intensywna terapia i izby przyjęć. Przegląd wskazuje, że potrzebne są dłuższe badania, zanim takie działania zostaną wdrożone jako element ochrony zdrowia pracowników."
+  },
+  {
+   "id": "pm:43258167",
+   "source": "pubmed",
+   "title": "Evaluating the antibacterial activity of emulsified cinnamaldehyde essential oil against Clostridium perfringens",
+   "journal": "Poult Sci",
+   "date": "2026-12-09",
+   "authors": "Sun X, Hao X, Zhang H i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43258167/",
+   "topic": "eo",
+   "addedAt": "2026-12-31",
+   "summaryPl": "Badanie dotyczyło emulgowanego cynamaldehydu, składnika olejku cynamonowego, jako alternatywy dla antybiotyków dodawanych paszy drobiu. Działanie sprawdzono najpierw in vitro, a następnie u 126 jednodniowych kurcząt podzielonych na sześć grup, którym podawano bakterię Clostridium perfringens i różne dawki substancji z wodą pitną. Cynamaldehyd hamował wzrost bakterii i uszkadzał ich błony in vitro, a w doświadczeniu na kurczętach dawki 30 i 60 ppm zmniejszały zmiany jelitowe, przenoszenie bakterii do wątroby i poprawiały barierę jelitową.",
+   "titlePl": "Ocena działania przeciwbakteryjnego emulgowanego olejku z cynamonu (cynamaldehydu) wobec Clostridium perfringens",
+   "takeaway": "Badanie dotyczy kurcząt hodowlanych i hodowli bakterii, a nie ludzi, więc wyników nie można bezpośrednio przenosić na stosowanie olejków u ludzi. Jest to ograniczenie wynikające z charakteru badania i jego zastosowania w weterynarii, a nie wskazanie do stosowania w aromaterapii."
+  },
   {
    "id": "pm:43254734",
    "source": "pubmed",
