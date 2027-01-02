@@ -1,6 +1,90 @@
 {
- "updatedAt": "2027-01-01T13:26:01.923Z",
+ "updatedAt": "2027-01-02T11:58:12.260Z",
  "items": [
+  {
+   "id": "ia:mgielka-do-wlosow-olejek-rozmarynowy-i-woda",
+   "source": "instytut",
+   "title": "Psik i włosy rosną?! Mgiełka do włosów z rozmarynem ma haczyk",
+   "link": "https://www.instytutaroma.pl/mgielka-do-wlosow-olejek-rozmarynowy-i-woda/",
+   "date": "2027-01-02",
+   "addedAt": "2027-01-02",
+   "summaryPl": "Artykuł dotyczy mgiełki do włosów, która zawiera olejek rozmarynowy i wodę i jest popularna w internecie. Autorzy zapowiadają wyjaśnienie, dlaczego olejek unosi się na wierzchu, co mówią badania oraz jak przygotować mgiełkę lepiej. Streszczenie nie podaje jednak konkretnych wyników badań.",
+   "titlePl": "Psik i włosy rosną?! Mgiełka do włosów z rozmarynem ma haczyk",
+   "takeaway": "Z samego streszczenia nie wynika, że mgiełka wpływa na wzrost włosów, dlatego nie należy obiecywać takich efektów klientkom. Przed polecaniem warto przeczytać pełny artykuł i sprawdzić, na jakich danych opiera się jego treść."
+  },
+  {
+   "id": "ia:olejki-eteryczne-na-bol-po-operacji",
+   "source": "instytut",
+   "title": "Olejki na ból po operacji? Przejrzano 22 badania ze szpitali",
+   "link": "https://www.instytutaroma.pl/olejki-eteryczne-na-bol-po-operacji/",
+   "date": "2027-01-02",
+   "addedAt": "2027-01-02",
+   "summaryPl": "Artykuł omawia przegląd 22 badań z fińskiego szpitala, w których stosowano olejki lawendowy, miętowy, pomarańczowy i cytrynowy u pacjentów po operacjach. Autorzy zapowiadają przystępne wyjaśnienie tego, jak olejki pomagały pacjentom. Streszczenie nie podaje szczegółowych wyników ani wniosków z przeglądu.",
+   "titlePl": "Olejki na ból po operacji? Przejrzano 22 badania ze szpitali",
+   "takeaway": "Przegląd obejmuje różne badania, a z samego streszczenia nie wiadomo, jak mocne były ich wyniki, dlatego nie należy obiecywać łagodzenia bólu po operacji. Aromaterapeutka powinna też pamiętać, że decyzje o leczeniu bólu pooperacyjnego należą do lekarza i zespołu medycznego."
+  },
+  {
+   "id": "pm:43257708",
+   "source": "pubmed",
+   "title": "Chemical Composition and Biological Activities of Mentha rotundifolia Essential Oils: Effects of Developmental Stage and Geographic Origin",
+   "journal": "Chem Biodivers",
+   "date": "2027-01",
+   "authors": "Mebrouki F, Moghrani H, Belkadi A i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43257708/",
+   "topic": "eo",
+   "addedAt": "2027-01-02",
+   "summaryPl": "Badanie dotyczyło wydajności, składu i aktywności olejku eterycznego z rośliny Mentha rotundifolia w zależności od etapu wzrostu oraz miejsca zbioru. Próbki pochodziły z dwóch miejscowości w północno-wschodniej Algierii i zebrano je w fazie wegetatywnej oraz w fazie kwitnienia. Skład oleju określono metodą GC-MS, aktywność antyoksydacyjną oceniono testem DPPH, a przeciwzapalną na modelu obrzęku łapy wywołanego karagenem u myszy. Największy efekt przeciwzapalny wykazały oleje z fazy kwitnienia, które zawierały więcej tlenku piperitenonu.",
+   "titlePl": "Skład chemiczny i aktywność biologiczna olejków eterycznych Mentha rotundifolia: wpływ etapu rozwoju i pochodzenia geograficznego",
+   "takeaway": "Wyniki pochodzą z badań laboratoryjnych i z doświadczenia na myszach, więc nie przekładają się bezpośrednio na działanie u ludzi. Nie należy na tej podstawie stosować tego oleju w celu łagodzenia stanów zapalnych."
+  },
+  {
+   "id": "pm:43265200",
+   "source": "pubmed",
+   "title": "Phytochemicals as quorum sensing inhibitors and antibiofilm agents: interference mechanisms",
+   "journal": "ADMET DMPK",
+   "date": "2026-12-20",
+   "authors": "Pottoo U, Bhandari M, Gani A i in.",
+   "types": [
+    "przegląd"
+   ],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43265200/",
+   "topic": "eo",
+   "addedAt": "2027-01-02",
+   "summaryPl": "Przegląd narracyjny opisuje, jak związki roślinne, w tym składniki olejków eterycznych, zakłócają wyczuwanie kworum (QS) i tworzenie biofilmów bakteryjnych. Autorzy uporządkowali dane według punktu oddziaływania, a nie według konkretnych związków. Główny wynik to to, że w połączeniu z antybiotykami niektóre fitochemikalia mogą przywracać lub wzmacniać działanie wobec ustalonych biofilmów. Badacze wskazują jednak na przeszkody, takie jak słaba rozpuszczalność, ograniczona biodostępność i mała liczba badań in vivo oraz klinicznych.",
+   "titlePl": "Fitochemikalia jako inhibitory wyczuwania kworum i środki działające na biofilmy: mechanizmy interferencji",
+   "takeaway": "Związki roślinne należy traktować raczej jako możliwe uzupełnienie istniejących leków niż ich zamiennik. Dane pochodzą głównie z badań laboratoryjnych, więc nie przekładają się bezpośrednio na zastosowanie w praktyce doradczej dotyczącej olejków eterycznych."
+  },
+  {
+   "id": "pm:43266062",
+   "source": "pubmed",
+   "title": "Effects of eugenol supplementation on growth performance, biochemical parameters, intestinal morphology, and gut microflora in broiler turkeys",
+   "journal": "Front Vet Sci",
+   "date": "2026-12-18",
+   "authors": "Belhadj Slimen I, Snih S, Hamzaoui R i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43266062/",
+   "topic": "eo",
+   "addedAt": "2027-01-02",
+   "summaryPl": "Badanie dotyczyło dodatku eugenolu, głównego składnika olejku goździkowego, do paszy dla indyków rzeźnych jako alternatywy dla antybiotyków stymulujących wzrost. Do doświadczenia przydzielono 648 jednodniowych piskląt, które otrzymywały dietę podstawową lub dietę z eugenolem. W okresie startowym eugenol zwiększył masę ciała i dzienny przyrost masy oraz poprawił wskaźnik wykorzystania paszy, a nie wpłynął istotnie na wydajność tuszek ani masę narządów trawiennych. Dodatek zmieniał też liczebność wybranych bakterii jelitowych i niektóre parametry budowy jelita, np. w dwunastnicy.",
+   "titlePl": "Wpływ suplementacji eugenolem na wyniki wzrostu, parametry biochemiczne, morfologię jelit i mikroflorę jelitową indyków rzeźnych",
+   "takeaway": "Wyniki dotyczą zwierząt hodowlanych i dodatku do paszy, a nie ludzi ani stosowania olejków eterycznych w domu. Ponieważ badanie zostało przeprowadzone na drobiu, nie można z niego wyciągać wniosków o działaniu eugenolu u ludzi."
+  },
+  {
+   "id": "pm:43266038",
+   "source": "pubmed",
+   "title": "Antifungal activity of Origanum vulgare and Pelargonium graveolens essential oils against fungi associated with Dendroctonus mexicanus : ergosterol analysis and molecular modeling",
+   "journal": "Front Plant Sci",
+   "date": "2026-12-18",
+   "authors": "Ayala-Guerrero LM, Pérez-Aguilar J, Aguilar-Paredes OA i in.",
+   "types": [],
+   "link": "https://pubmed.ncbi.nlm.nih.gov/43266038/",
+   "topic": "eo",
+   "addedAt": "2027-01-02",
+   "summaryPl": "Badano, jak olejki eteryczne z czterech roślin (Pelargonium graveolens, Origanum vulgare, Salvia rosmarinus i Mentha piperita) działają na cztery szczepy grzybów wyizolowane z ciała kornika Dendroctonus mexicanus. Stosowano testy hamowania wzrostu grzybni, oznaczanie najmniejszego stężenia hamującego (MIC), pomiar zawartości ergosterolu oraz modelowanie molekularne karwakrolu i cytronellolu. Najsilniejsze działanie wykazał olejek z Origanum vulgare, z wartościami MIC 0,47 mg/mL wobec Mucor sp. i 0,95 mg/mL wobec Penicillium sp. Autorzy sugerują, że zmiany zawartości ergosterolu mogą przyczyniać się do tego działania.",
+   "titlePl": "Działanie przeciwgrzybicze olejków eterycznych z Origanum vulgare i Pelargonium graveolens wobec grzybów związanych z Dendroctonus mexicanus: analiza ergosterolu i modelowanie molekularne",
+   "takeaway": "Jest to badanie in vitro na grzybach leśnych, bez wniosków dotyczących zastosowania u ludzi. Nie można na jego podstawie przenosić efektów przeciwgrzybiczych na zdrowie skóry ani dróg oddechowych."
+  },
   {
    "id": "ia:kamfora-w-domu-czy-jest-bezpieczna-dla-dzieci",
    "source": "instytut",
